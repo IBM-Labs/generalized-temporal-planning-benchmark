@@ -1,6 +1,6 @@
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Match-cellar problems: wraps the IPC generator `matchcellar/matchcellar.py` (pddl-generators,
 run from a copy in .work/generators; the checkout is only read).

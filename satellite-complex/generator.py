@@ -1,6 +1,6 @@
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Satellite (Complex) problems: wraps the IPC generator `satgen -c -T <tightness>` (pddl-generators,
 COMPLEX; built from a copy in .work/generators by `common/gentools.py`'s `compiled_generator`).

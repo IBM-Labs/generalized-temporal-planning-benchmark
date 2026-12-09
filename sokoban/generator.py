@@ -1,6 +1,6 @@
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Sokoban (IPC 2008 temporal, multi-player) problems, from the initial-state generator of Bento,
 Pereira & Lelis (IJCAI 2019), the authors' code in the submodule `sokoban-instance-generator/`.

@@ -1,6 +1,6 @@
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 # The chained generator: the state carried over from one wave to the next, and generate_problem.
 #!/usr/bin/env python3

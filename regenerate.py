@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Regenerate the benchmark's test instances from each domain's generator and `test/test.json`.
 

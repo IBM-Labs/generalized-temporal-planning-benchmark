@@ -1,6 +1,6 @@
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Woodworking (IPC 2008, temporal, numeric) problems: wraps pddl-generators'
 `woodworking/temporal/create_woodworking_instance.py` (run from a copy in .work/generators/woodworking-temporal/).

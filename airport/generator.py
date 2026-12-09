@@ -1,6 +1,6 @@
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Airport ground operations (temporal) problems from our chained airport generator in `source/`: `problem_text` (the last wave of a chain of `chain_waves` waves from
 `generate_chained_airport_instances`, no planner run) made temporal by `to_temporal` (domain name, total-time

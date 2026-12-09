@@ -180,7 +180,7 @@ an existing one.
 
 ## License
 
-The code and the generated instances in this repository are under the [Apache License 2.0](LICENSE). The domain
+The code and the generated instances in this repository are under the [MIT License](LICENSE). The domain
 files are those of the International Planning Competitions and their authors, except airport, which is adapted
 from Jan Dolejší's VS Code PDDL samples (MIT License). The two submodules, pddl-generators and Bento, Pereira and
 Lelis's sokoban generator, are separate projects under their own terms. Blossom V is not part of this repository:
