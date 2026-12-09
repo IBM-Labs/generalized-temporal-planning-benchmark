@@ -1,6 +1,6 @@
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Storage (Time) problems: wraps the IPC 2006 generator `storage` (pddl-generators, the
 propositional generator; this domain's problems have the same predicates and no numeric fluents). `make_problem`

@@ -1,6 +1,6 @@
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Parking (time) problems: wraps the IPC generator
 `parking-generator.pl <name> <curbs> <cars> time <seed>` (pddl-generators `parking/`, run from the checkout,

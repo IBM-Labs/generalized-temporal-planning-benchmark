@@ -34,15 +34,14 @@ For a list of the maintainers, see the [MAINTAINERS.md](MAINTAINERS.md) page.
 
 ## Legal
 
-Each source file must include a license header for the Apache
-Software License 2.0. Using the SPDX format is the simplest approach.
-e.g.
+Each source file must include a license header for the MIT License. Using the SPDX format is the simplest
+approach, e.g.
 
 ```
 /*
 Copyright <holder> All Rights Reserved.
 
-SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: MIT
 */
 ```
 

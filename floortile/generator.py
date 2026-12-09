@@ -1,6 +1,6 @@
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Floortile (time, IPC 2014 domain) problems: wraps the IPC generator
 `floortile-generator.py <name> <rows> <columns> <robots> time <seed>` (pddl-generators `floortile/`, run

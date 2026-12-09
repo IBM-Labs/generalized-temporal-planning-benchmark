@@ -1,6 +1,6 @@
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Pathways (metric time) problems (IPC 2006 Pathways-MetricTime): wraps the IPC generator `pathways`
 (pddl-generators `pathways/`, by Dimopoulos, Gerevini and Saetti) with its numeric (`-N`) and durative

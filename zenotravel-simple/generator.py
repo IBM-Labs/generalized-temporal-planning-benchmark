@@ -1,6 +1,6 @@
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """ZenoTravel (Time, Simple) problems: wraps the IPC generator `ztravel -s <seed> <#cities> <#planes>
 <#people> 1000` (pddl-generators, SIMPLE; built from a copy in .work/generators by

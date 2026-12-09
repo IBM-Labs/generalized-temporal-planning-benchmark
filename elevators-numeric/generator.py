@@ -1,6 +1,6 @@
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Elevators (temporal, numeric) problems: wraps the IPC 2008 generator in pddl-generators
 `elevators/` (built from copies in .work/generators/elevators-numeric; the checkout is only read).

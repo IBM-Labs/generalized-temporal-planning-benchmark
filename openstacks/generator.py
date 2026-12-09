@@ -1,6 +1,6 @@
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Openstacks (time) problems (IPC 2006 Openstacks-Time, by Patrik Haslum): orders include products; a product is
 made (`make-time`) only once every order including it is started; an order is shipped once all its products are

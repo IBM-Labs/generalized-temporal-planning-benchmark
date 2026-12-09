@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Problem generator for the temporal pipesworld-tankage domain (IPC 2004, `pipesworld_strips`).
 

@@ -1,6 +1,6 @@
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Satellite (Time) problems: wraps the IPC generator `satgen -t` (pddl-generators; built from
 a copy in .work/generators by `binary()`).

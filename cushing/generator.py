@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Problem generator for the temporal Cushing domain (IPC 2018, `(:domain testdomain)`).
 

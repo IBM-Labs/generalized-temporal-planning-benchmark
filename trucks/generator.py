@@ -1,6 +1,6 @@
 #
 # Copyright IBM Corp. 2026
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 #
 """Trucks (time) problems (IPC 2006 Trucks-Time): wraps the IPC generator `trucks` (pddl-generators `trucks/`,
 by Dimopoulos, Gerevini and Saetti) with its `-time` option, which writes the Trucks-Time instances: trucks with
