@@ -1,0 +1,294 @@
+{
+ "domain": "transport",
+ "problems": {
+  "train-01": {
+   "split": "train",
+   "seed": 1,
+   "params": {
+    "variant": "city",
+    "packages": 2,
+    "nodes": 4
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 189.005
+   }
+  },
+  "train-02": {
+   "split": "train",
+   "seed": 2,
+   "params": {
+    "variant": "city",
+    "packages": 2
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 172.0014
+   }
+  },
+  "train-03": {
+   "split": "train",
+   "seed": 3,
+   "params": {
+    "variant": "city",
+    "packages": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 165.005
+   }
+  },
+  "train-04": {
+   "split": "train",
+   "seed": 4,
+   "params": {
+    "variant": "two-cities",
+    "packages": 2,
+    "nodes": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 218.006
+   }
+  },
+  "train-05": {
+   "split": "train",
+   "seed": 5,
+   "params": {
+    "variant": "two-cities",
+    "packages": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 401.008
+   }
+  },
+  "train-06": {
+   "split": "train",
+   "seed": 6,
+   "params": {
+    "variant": "two-cities",
+    "packages": 3
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 1431.0105
+   }
+  },
+  "train-07": {
+   "split": "train",
+   "seed": 7,
+   "params": {
+    "variant": "hubs",
+    "packages": 2
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 69.0024
+   }
+  },
+  "train-08": {
+   "split": "train",
+   "seed": 8,
+   "params": {
+    "variant": "hubs",
+    "packages": 2,
+    "citysize": 2
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 166.0048
+   }
+  },
+  "train-09": {
+   "split": "train",
+   "seed": 9,
+   "params": {
+    "variant": "hubs",
+    "packages": 3
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 122.0044
+   }
+  },
+  "train-10": {
+   "split": "train",
+   "seed": 10,
+   "params": {
+    "variant": "city",
+    "packages": 3,
+    "trucks": 1
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 287.011
+   }
+  },
+  "improve-01": {
+   "split": "improve",
+   "seed": 101,
+   "params": {
+    "variant": "city",
+    "packages": 4
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 460.017
+   }
+  },
+  "improve-02": {
+   "split": "improve",
+   "seed": 102,
+   "params": {
+    "variant": "city",
+    "packages": 5
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 547.0063
+   }
+  },
+  "improve-03": {
+   "split": "improve",
+   "seed": 103,
+   "params": {
+    "variant": "city",
+    "packages": 6
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 424.0039
+   }
+  },
+  "improve-04": {
+   "split": "improve",
+   "seed": 104,
+   "params": {
+    "variant": "two-cities",
+    "packages": 4
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 1209.009
+   }
+  },
+  "improve-05": {
+   "split": "improve",
+   "seed": 105,
+   "params": {
+    "variant": "two-cities",
+    "packages": 5,
+    "nodes": 5
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 641.015
+   }
+  },
+  "improve-06": {
+   "split": "improve",
+   "seed": 106,
+   "params": {
+    "variant": "two-cities",
+    "packages": 6,
+    "nodes": 4
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 1453.038
+   }
+  },
+  "improve-07": {
+   "split": "improve",
+   "seed": 4107,
+   "params": {
+    "variant": "hubs",
+    "packages": 4
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 204.0048
+   }
+  },
+  "improve-08": {
+   "split": "improve",
+   "seed": 108,
+   "params": {
+    "variant": "hubs",
+    "packages": 5
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 289.0075
+   }
+  },
+  "improve-09": {
+   "split": "improve",
+   "seed": 3109,
+   "params": {
+    "variant": "hubs",
+    "packages": 6
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 292.008
+   }
+  },
+  "improve-10": {
+   "split": "improve",
+   "seed": 110,
+   "params": {
+    "variant": "city",
+    "packages": 5,
+    "trucks": 2
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 1186.0132
+   }
+  },
+  "probe-1": {
+   "split": "probe",
+   "seed": 90000,
+   "params": {
+    "packages": 16
+   }
+  },
+  "probe-2": {
+   "split": "probe",
+   "seed": 90001,
+   "params": {
+    "packages": 20
+   }
+  },
+  "probe-3": {
+   "split": "probe",
+   "seed": 90002,
+   "params": {
+    "packages": 28
+   }
+  },
+  "probe-4": {
+   "split": "probe",
+   "seed": 90003,
+   "params": {
+    "packages": 40
+   }
+  },
+  "probe-5": {
+   "split": "probe",
+   "seed": 90004,
+   "params": {
+    "packages": 56
+   }
+  },
+  "probe-6": {
+   "split": "probe",
+   "seed": 90005,
+   "params": {
+    "packages": 80
+   }
+  }
+ }
+}

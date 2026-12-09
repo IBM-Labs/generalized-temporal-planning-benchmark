@@ -1,0 +1,75 @@
+(define (problem train-10)
+  (:domain pipesworld_strips_no_tankage)
+  (:objects
+    B0 B1 B2 B3 B4 B5 B6 B7 - batch-atom
+    A1 A2 A3 A4 - area
+    S23 S12 S14 - pipe
+  )
+  (:init
+    ;; speed of pipe segments
+    (= (speed S23) 1)
+    (= (speed S12) 1)
+    (= (speed S14) 1)
+    ;; All pipelines segments are in normal state
+    (normal S23)
+    (normal S12)
+    (normal S14)
+    ;; Interfaces restrictions
+    (may-interface lco lco)
+    (may-interface gasoleo gasoleo)
+    (may-interface rat-a rat-a)
+    (may-interface oca1 oca1)
+    (may-interface oc1b oc1b)
+    (may-interface lco gasoleo)
+    (may-interface gasoleo lco)
+    (may-interface lco oca1)
+    (may-interface oca1 lco)
+    (may-interface lco oc1b)
+    (may-interface oc1b lco)
+    (may-interface lco rat-a)
+    (may-interface rat-a lco)
+    (may-interface gasoleo rat-a)
+    (may-interface rat-a gasoleo)
+    (may-interface gasoleo oca1)
+    (may-interface oca1 gasoleo)
+    (may-interface gasoleo oc1b)
+    (may-interface oc1b gasoleo)
+    (may-interface oca1 oc1b)
+    (may-interface oc1b oca1)
+    ;; Network topology definition
+    (connect A2 A3 S23)
+    (connect A1 A2 S12)
+    (connect A1 A4 S14)
+    ;; Batch-atoms products
+    (is-product B0 oca1)
+    (is-product B1 gasoleo)
+    (is-product B2 oc1b)
+    (is-product B3 gasoleo)
+    (is-product B4 lco)
+    (is-product B5 oca1)
+    (is-product B6 oca1)
+    (is-product B7 oca1)
+    ;; Batch-atoms initially located in areas
+    (on B1 A2)
+    (on B2 A3)
+    (on B4 A2)
+    (on B6 A1)
+    (on B7 A1)
+    ;; Batch-atoms initially located in pipes
+    (first B3 S23)
+    (last B3 S23)
+    (first B5 S12)
+    (last B5 S12)
+    (first B0 S14)
+    (last B0 S14)
+    ;; Unitary pipeline segments
+    (unitary S23)
+    (unitary S12)
+    (unitary S14)
+  )
+  (:goal (and
+    (on B4 A1)
+    (on B0 A1)
+  ))
+  (:metric minimize (total-time))
+)

@@ -1,0 +1,313 @@
+{
+ "domain": "crew-planning",
+ "problems": {
+  "train-01": {
+   "split": "train",
+   "seed": 1,
+   "params": {
+    "crew": 1,
+    "days": 1,
+    "util": 40
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 1455.01
+   }
+  },
+  "train-02": {
+   "split": "train",
+   "seed": 2,
+   "params": {
+    "crew": 1,
+    "days": 1,
+    "util": 60
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 1440.0
+   }
+  },
+  "train-03": {
+   "split": "train",
+   "seed": 3,
+   "params": {
+    "crew": 1,
+    "days": 1,
+    "util": 80
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 1440.0
+   }
+  },
+  "train-04": {
+   "split": "train",
+   "seed": 4,
+   "params": {
+    "crew": 1,
+    "days": 1,
+    "util": 100
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 1440.0
+   }
+  },
+  "train-05": {
+   "split": "train",
+   "seed": 5,
+   "params": {
+    "crew": 1,
+    "days": 1,
+    "util": 100
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 1440.0
+   }
+  },
+  "train-06": {
+   "split": "train",
+   "seed": 6,
+   "params": {
+    "crew": 2,
+    "days": 1,
+    "util": 40
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 1440.0
+   }
+  },
+  "train-07": {
+   "split": "train",
+   "seed": 7,
+   "params": {
+    "crew": 2,
+    "days": 1,
+    "util": 60
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 1440.0
+   }
+  },
+  "train-08": {
+   "split": "train",
+   "seed": 8,
+   "params": {
+    "crew": 2,
+    "days": 1,
+    "util": 80
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 1440.0
+   }
+  },
+  "train-09": {
+   "split": "train",
+   "seed": 9,
+   "params": {
+    "crew": 2,
+    "days": 1,
+    "util": 100
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 1455.012
+   }
+  },
+  "train-10": {
+   "split": "train",
+   "seed": 10,
+   "params": {
+    "crew": 2,
+    "days": 1,
+    "util": 60
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 1440.0
+   }
+  },
+  "improve-01": {
+   "split": "improve",
+   "seed": 101,
+   "params": {
+    "crew": 3,
+    "days": 1,
+    "util": 60
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 1440.0
+   }
+  },
+  "improve-02": {
+   "split": "improve",
+   "seed": 102,
+   "params": {
+    "crew": 3,
+    "days": 1,
+    "util": 100
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 1455.012
+   }
+  },
+  "improve-03": {
+   "split": "improve",
+   "seed": 103,
+   "params": {
+    "crew": 1,
+    "days": 2,
+    "util": 60
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 2880.0005
+   }
+  },
+  "improve-04": {
+   "split": "improve",
+   "seed": 104,
+   "params": {
+    "crew": 1,
+    "days": 2,
+    "util": 100
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 2880.0005
+   }
+  },
+  "improve-05": {
+   "split": "improve",
+   "seed": 105,
+   "params": {
+    "crew": 2,
+    "days": 2,
+    "util": 60
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 2880.001
+   }
+  },
+  "improve-06": {
+   "split": "improve",
+   "seed": 106,
+   "params": {
+    "crew": 2,
+    "days": 2,
+    "util": 80
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 2880.001
+   }
+  },
+  "improve-07": {
+   "split": "improve",
+   "seed": 107,
+   "params": {
+    "crew": 2,
+    "days": 2,
+    "util": 100
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 2910.023
+   }
+  },
+  "improve-08": {
+   "split": "improve",
+   "seed": 108,
+   "params": {
+    "crew": 3,
+    "days": 2,
+    "util": 60
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 2880.001
+   }
+  },
+  "improve-09": {
+   "split": "improve",
+   "seed": 109,
+   "params": {
+    "crew": 3,
+    "days": 2,
+    "util": 80
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 2880.001
+   }
+  },
+  "improve-10": {
+   "split": "improve",
+   "seed": 110,
+   "params": {
+    "crew": 3,
+    "days": 2,
+    "util": 100
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 2910.025
+   }
+  },
+  "probe-1": {
+   "split": "probe",
+   "seed": 90000,
+   "params": {
+    "crew": 4,
+    "days": 3
+   }
+  },
+  "probe-2": {
+   "split": "probe",
+   "seed": 90001,
+   "params": {
+    "crew": 4,
+    "days": 4
+   }
+  },
+  "probe-3": {
+   "split": "probe",
+   "seed": 90002,
+   "params": {
+    "crew": 5,
+    "days": 4
+   }
+  },
+  "probe-4": {
+   "split": "probe",
+   "seed": 90003,
+   "params": {
+    "crew": 5,
+    "days": 5
+   }
+  },
+  "probe-5": {
+   "split": "probe",
+   "seed": 90004,
+   "params": {
+    "crew": 6,
+    "days": 5
+   }
+  },
+  "probe-6": {
+   "split": "probe",
+   "seed": 90005,
+   "params": {
+    "crew": 6,
+    "days": 6
+   }
+  }
+ }
+}

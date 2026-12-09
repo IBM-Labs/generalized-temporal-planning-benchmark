@@ -1,0 +1,68 @@
+; Chain wave 3 — generated with seed 2006
+(define (problem level-02-s05)
+  (:domain airport-ground-operations-temporal)
+  (:objects
+    plane-b767-400-w2 plane-a330-200-w3 - heavy-plane
+    plane-a320neo-w3 plane-b737-800-w3 plane-atr72-w3 - light-plane
+    runway-code4-1 - long-runway
+    runway-code3-1 runway-code1-1 - short-runway
+    gate1 gate2 gate3 - gate
+    cleaner1 - cleaners
+    fueltruck1 fueltruck2 - fuel-truck
+  )
+  (:init
+    (cleared-for-take-off plane-b767-400-w2)
+    (= (fuel-needed plane-b767-400-w2) 1034)
+    (needs-cleaning plane-b767-400-w2)
+    (at_gate plane-b767-400-w2)
+    (at_plane_gate plane-b767-400-w2 gate2)
+    (no_passengers plane-b767-400-w2)
+    (final-approach plane-a320neo-w3)
+    (needs-disembarking plane-a320neo-w3)
+    (cleared-for-take-off plane-a320neo-w3)
+    (= (fuel-needed plane-a320neo-w3) 937)
+    (needs-cleaning plane-a320neo-w3)
+    (needs-de-icing plane-a320neo-w3)
+    (final-approach plane-b737-800-w3)
+    (needs-disembarking plane-b737-800-w3)
+    (cleared-for-take-off plane-b737-800-w3)
+    (= (fuel-needed plane-b737-800-w3) 1407)
+    (clean plane-b737-800-w3)
+    (needs-de-icing plane-b737-800-w3)
+    (final-approach plane-atr72-w3)
+    (needs-disembarking plane-atr72-w3)
+    (cleared-for-take-off plane-atr72-w3)
+    (= (fuel-needed plane-atr72-w3) 1096)
+    (needs-cleaning plane-atr72-w3)
+    (final-approach plane-a330-200-w3)
+    (needs-disembarking plane-a330-200-w3)
+    (cleared-for-take-off plane-a330-200-w3)
+    (= (fuel-needed plane-a330-200-w3) 890)
+    (clean plane-a330-200-w3)
+    (available_runway runway-code4-1)
+    (available_runway runway-code3-1)
+    (available_runway runway-code1-1)
+    (available_gate gate1)
+    (available_gate gate3)
+    (available_cleaners cleaner1)
+    (available_fuel-truck fueltruck1)
+    (= (fuel-truck-level fueltruck1) 3075)
+    (available_fuel-truck fueltruck2)
+    (= (fuel-truck-level fueltruck2) 3681)
+    (= (fuel-plane-capacity) 7000)
+    (= (fuel-plane-level) 1000)
+    (= (fuel-truck-capacity) 5000)
+    (= (fueling-speed) 100)
+  )
+  (:goal
+    (and
+      (taken-off plane-b767-400-w2)
+      (taken-off plane-b737-800-w3)
+      (taken-off plane-atr72-w3)
+      (taken-off plane-a330-200-w3)
+      (at_gate plane-a320neo-w3)
+      (no_passengers plane-a320neo-w3)
+    )
+  )
+  (:metric minimize (total-time))
+)

@@ -1,0 +1,333 @@
+{
+ "domain": "model-train",
+ "problems": {
+  "train-01": {
+   "split": "train",
+   "seed": 1,
+   "params": {
+    "variant": "loop",
+    "tracks": 2,
+    "trains": 1
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 310.17,
+    "plan": "witness/train-01.plan"
+   }
+  },
+  "train-02": {
+   "split": "train",
+   "seed": 2,
+   "params": {
+    "variant": "loop",
+    "tracks": 2,
+    "trains": 2
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 600.33,
+    "plan": "witness/train-02.plan"
+   }
+  },
+  "train-03": {
+   "split": "train",
+   "seed": 3,
+   "params": {
+    "variant": "loop",
+    "tracks": 2,
+    "trains": 2
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 600.33,
+    "plan": "witness/train-03.plan"
+   }
+  },
+  "train-04": {
+   "split": "train",
+   "seed": 4,
+   "params": {
+    "variant": "loop",
+    "tracks": 4,
+    "trains": 2
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 1447.06,
+    "plan": "witness/train-04.plan"
+   }
+  },
+  "train-05": {
+   "split": "train",
+   "seed": 5,
+   "params": {
+    "variant": "loop",
+    "tracks": 4,
+    "trains": 2
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 1447.06,
+    "plan": "witness/train-05.plan"
+   }
+  },
+  "train-06": {
+   "split": "train",
+   "seed": 6,
+   "params": {
+    "variant": "crossover",
+    "tracks": 2,
+    "trains": 1
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 62.04,
+    "plan": "witness/train-06.plan"
+   }
+  },
+  "train-07": {
+   "split": "train",
+   "seed": 7,
+   "params": {
+    "variant": "crossover",
+    "tracks": 2,
+    "trains": 2
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 331.2,
+    "plan": "witness/train-07.plan"
+   }
+  },
+  "train-08": {
+   "split": "train",
+   "seed": 8,
+   "params": {
+    "variant": "crossover",
+    "tracks": 2,
+    "trains": 2
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 331.2,
+    "plan": "witness/train-08.plan"
+   }
+  },
+  "train-09": {
+   "split": "train",
+   "seed": 9,
+   "params": {
+    "variant": "crossover",
+    "tracks": 4,
+    "trains": 2
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 387.31,
+    "plan": "witness/train-09.plan"
+   }
+  },
+  "train-10": {
+   "split": "train",
+   "seed": 10,
+   "params": {
+    "variant": "crossover",
+    "tracks": 4,
+    "trains": 2
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 608.47,
+    "plan": "witness/train-10.plan"
+   }
+  },
+  "improve-01": {
+   "split": "improve",
+   "seed": 101,
+   "params": {
+    "variant": "loop",
+    "tracks": 4,
+    "trains": 3
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 2575.86,
+    "plan": "witness/improve-01.plan"
+   }
+  },
+  "improve-02": {
+   "split": "improve",
+   "seed": 102,
+   "params": {
+    "variant": "loop",
+    "tracks": 4,
+    "trains": 4
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 5747.99,
+    "plan": "witness/improve-02.plan"
+   }
+  },
+  "improve-03": {
+   "split": "improve",
+   "seed": 103,
+   "params": {
+    "variant": "loop",
+    "tracks": 6,
+    "trains": 3
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 3094.7,
+    "plan": "witness/improve-03.plan"
+   }
+  },
+  "improve-04": {
+   "split": "improve",
+   "seed": 104,
+   "params": {
+    "variant": "loop",
+    "tracks": 6,
+    "trains": 4
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 4836.16,
+    "plan": "witness/improve-04.plan"
+   }
+  },
+  "improve-05": {
+   "split": "improve",
+   "seed": 105,
+   "params": {
+    "variant": "loop",
+    "tracks": 6,
+    "trains": 4
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 5326.58,
+    "plan": "witness/improve-05.plan"
+   }
+  },
+  "improve-06": {
+   "split": "improve",
+   "seed": 106,
+   "params": {
+    "variant": "crossover",
+    "tracks": 4,
+    "trains": 3
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 1146.0,
+    "plan": "witness/improve-06.plan"
+   }
+  },
+  "improve-07": {
+   "split": "improve",
+   "seed": 107,
+   "params": {
+    "variant": "crossover",
+    "tracks": 4,
+    "trains": 4
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 794.65,
+    "plan": "witness/improve-07.plan"
+   }
+  },
+  "improve-08": {
+   "split": "improve",
+   "seed": 108,
+   "params": {
+    "variant": "crossover",
+    "tracks": 6,
+    "trains": 3
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 946.85,
+    "plan": "witness/improve-08.plan"
+   }
+  },
+  "improve-09": {
+   "split": "improve",
+   "seed": 109,
+   "params": {
+    "variant": "crossover",
+    "tracks": 6,
+    "trains": 4
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 1717.58,
+    "plan": "witness/improve-09.plan"
+   }
+  },
+  "improve-10": {
+   "split": "improve",
+   "seed": 110,
+   "params": {
+    "variant": "crossover",
+    "tracks": 6,
+    "trains": 4
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 1190.08,
+    "plan": "witness/improve-10.plan"
+   }
+  },
+  "probe-1": {
+   "split": "probe",
+   "seed": 90000,
+   "params": {
+    "tracks": 12,
+    "trains": 8
+   }
+  },
+  "probe-2": {
+   "split": "probe",
+   "seed": 90001,
+   "params": {
+    "tracks": 16,
+    "trains": 10
+   }
+  },
+  "probe-3": {
+   "split": "probe",
+   "seed": 90002,
+   "params": {
+    "tracks": 20,
+    "trains": 12
+   }
+  },
+  "probe-4": {
+   "split": "probe",
+   "seed": 90003,
+   "params": {
+    "tracks": 24,
+    "trains": 16
+   }
+  },
+  "probe-5": {
+   "split": "probe",
+   "seed": 90004,
+   "params": {
+    "tracks": 30,
+    "trains": 20
+   }
+  },
+  "probe-6": {
+   "split": "probe",
+   "seed": 90005,
+   "params": {
+    "tracks": 36,
+    "trains": 24
+   }
+  }
+ }
+}

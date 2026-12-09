@@ -1,0 +1,267 @@
+{
+ "domain": "openstacks",
+ "problems": {
+  "train-01": {
+   "split": "train",
+   "seed": 1,
+   "params": {
+    "n": 4
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 84.0022
+   }
+  },
+  "train-02": {
+   "split": "train",
+   "seed": 2,
+   "params": {
+    "n": 4
+   },
+   "reference": {
+    "planner": "tfd",
+    "makespan": 104.1
+   }
+  },
+  "train-03": {
+   "split": "train",
+   "seed": 3,
+   "params": {
+    "n": 5
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 115.0028
+   }
+  },
+  "train-04": {
+   "split": "train",
+   "seed": 4,
+   "params": {
+    "n": 5
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 75.0028
+   }
+  },
+  "train-05": {
+   "split": "train",
+   "seed": 5,
+   "params": {
+    "n": 6
+   },
+   "reference": {
+    "planner": "tfd",
+    "makespan": 155.14
+   }
+  },
+  "train-06": {
+   "split": "train",
+   "seed": 6,
+   "params": {
+    "n": 6
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 174.0032
+   }
+  },
+  "train-07": {
+   "split": "train",
+   "seed": 7,
+   "params": {
+    "n": 7
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 147.0032
+   }
+  },
+  "train-08": {
+   "split": "train",
+   "seed": 8,
+   "params": {
+    "n": 7
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 168.0034
+   }
+  },
+  "train-09": {
+   "split": "train",
+   "seed": 9,
+   "params": {
+    "n": 8
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 271.0041
+   }
+  },
+  "train-10": {
+   "split": "train",
+   "seed": 10,
+   "params": {
+    "n": 8
+   },
+   "reference": {
+    "planner": "tfd",
+    "makespan": 192.23
+   }
+  },
+  "improve-01": {
+   "split": "improve",
+   "seed": 101,
+   "params": {
+    "n": 8
+   },
+   "reference": {
+    "planner": "tfd",
+    "makespan": 214.18
+   }
+  },
+  "improve-02": {
+   "split": "improve",
+   "seed": 102,
+   "params": {
+    "n": 8
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 230.0038
+   }
+  },
+  "improve-03": {
+   "split": "improve",
+   "seed": 103,
+   "params": {
+    "n": 9
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 268.0041
+   }
+  },
+  "improve-04": {
+   "split": "improve",
+   "seed": 104,
+   "params": {
+    "n": 9
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 214.0038
+   }
+  },
+  "improve-05": {
+   "split": "improve",
+   "seed": 105,
+   "params": {
+    "n": 10
+   },
+   "reference": {
+    "planner": "tfd",
+    "makespan": 318.23
+   }
+  },
+  "improve-06": {
+   "split": "improve",
+   "seed": 106,
+   "params": {
+    "n": 10
+   },
+   "reference": {
+    "planner": "tfd",
+    "makespan": 459.25
+   }
+  },
+  "improve-07": {
+   "split": "improve",
+   "seed": 107,
+   "params": {
+    "n": 11
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 273.0052
+   }
+  },
+  "improve-08": {
+   "split": "improve",
+   "seed": 108,
+   "params": {
+    "n": 11
+   },
+   "reference": {
+    "planner": "tfd",
+    "makespan": 458.24
+   }
+  },
+  "improve-09": {
+   "split": "improve",
+   "seed": 109,
+   "params": {
+    "n": 12
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 282.0045
+   }
+  },
+  "improve-10": {
+   "split": "improve",
+   "seed": 110,
+   "params": {
+    "n": 12
+   },
+   "reference": {
+    "planner": "tfd",
+    "makespan": 536.28
+   }
+  },
+  "probe-1": {
+   "split": "probe",
+   "seed": 90000,
+   "params": {
+    "n": 30
+   }
+  },
+  "probe-2": {
+   "split": "probe",
+   "seed": 90001,
+   "params": {
+    "n": 40
+   }
+  },
+  "probe-3": {
+   "split": "probe",
+   "seed": 90002,
+   "params": {
+    "n": 60
+   }
+  },
+  "probe-4": {
+   "split": "probe",
+   "seed": 90003,
+   "params": {
+    "n": 80
+   }
+  },
+  "probe-5": {
+   "split": "probe",
+   "seed": 90004,
+   "params": {
+    "n": 110
+   }
+  },
+  "probe-6": {
+   "split": "probe",
+   "seed": 90005,
+   "params": {
+    "n": 150
+   }
+  }
+ }
+}

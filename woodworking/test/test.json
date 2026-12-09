@@ -1,0 +1,806 @@
+{
+ "domain": "woodworking",
+ "part": "Numeric",
+ "problems": {
+  "level-01-s001": {
+   "level": 1,
+   "seed": 10000,
+   "params": {
+    "kind": "sawing",
+    "n": 4
+   }
+  },
+  "level-01-s002": {
+   "level": 1,
+   "seed": 10001,
+   "params": {
+    "kind": "sawing",
+    "n": 4
+   }
+  },
+  "level-01-s003": {
+   "level": 1,
+   "seed": 10002,
+   "params": {
+    "kind": "sawing",
+    "n": 4
+   }
+  },
+  "level-01-s004": {
+   "level": 1,
+   "seed": 10003,
+   "params": {
+    "kind": "sawing",
+    "n": 4
+   }
+  },
+  "level-01-s005": {
+   "level": 1,
+   "seed": 10004,
+   "params": {
+    "kind": "painting",
+    "n": 4
+   }
+  },
+  "level-01-s006": {
+   "level": 1,
+   "seed": 10005,
+   "params": {
+    "kind": "painting",
+    "n": 4
+   }
+  },
+  "level-01-s007": {
+   "level": 1,
+   "seed": 10006,
+   "params": {
+    "kind": "painting",
+    "n": 4
+   }
+  },
+  "level-01-s008": {
+   "level": 1,
+   "seed": 10007,
+   "params": {
+    "kind": "general",
+    "n": 4
+   }
+  },
+  "level-01-s009": {
+   "level": 1,
+   "seed": 10008,
+   "params": {
+    "kind": "general",
+    "n": 4
+   }
+  },
+  "level-01-s010": {
+   "level": 1,
+   "seed": 10009,
+   "params": {
+    "kind": "general",
+    "n": 4
+   }
+  },
+  "level-02-s011": {
+   "level": 2,
+   "seed": 10010,
+   "params": {
+    "kind": "sawing",
+    "n": 6
+   }
+  },
+  "level-02-s012": {
+   "level": 2,
+   "seed": 10011,
+   "params": {
+    "kind": "sawing",
+    "n": 6
+   }
+  },
+  "level-02-s013": {
+   "level": 2,
+   "seed": 10012,
+   "params": {
+    "kind": "sawing",
+    "n": 6
+   }
+  },
+  "level-02-s014": {
+   "level": 2,
+   "seed": 10013,
+   "params": {
+    "kind": "sawing",
+    "n": 6
+   }
+  },
+  "level-02-s015": {
+   "level": 2,
+   "seed": 10014,
+   "params": {
+    "kind": "painting",
+    "n": 6
+   }
+  },
+  "level-02-s016": {
+   "level": 2,
+   "seed": 10015,
+   "params": {
+    "kind": "painting",
+    "n": 6
+   }
+  },
+  "level-02-s017": {
+   "level": 2,
+   "seed": 10016,
+   "params": {
+    "kind": "painting",
+    "n": 6
+   }
+  },
+  "level-02-s018": {
+   "level": 2,
+   "seed": 10017,
+   "params": {
+    "kind": "general",
+    "n": 6
+   }
+  },
+  "level-02-s019": {
+   "level": 2,
+   "seed": 10018,
+   "params": {
+    "kind": "general",
+    "n": 6
+   }
+  },
+  "level-02-s020": {
+   "level": 2,
+   "seed": 10019,
+   "params": {
+    "kind": "general",
+    "n": 6
+   }
+  },
+  "level-03-s021": {
+   "level": 3,
+   "seed": 10020,
+   "params": {
+    "kind": "sawing",
+    "n": 8
+   }
+  },
+  "level-03-s022": {
+   "level": 3,
+   "seed": 10021,
+   "params": {
+    "kind": "sawing",
+    "n": 8
+   }
+  },
+  "level-03-s023": {
+   "level": 3,
+   "seed": 10022,
+   "params": {
+    "kind": "sawing",
+    "n": 8
+   }
+  },
+  "level-03-s024": {
+   "level": 3,
+   "seed": 10023,
+   "params": {
+    "kind": "sawing",
+    "n": 8
+   }
+  },
+  "level-03-s025": {
+   "level": 3,
+   "seed": 10024,
+   "params": {
+    "kind": "painting",
+    "n": 8
+   }
+  },
+  "level-03-s026": {
+   "level": 3,
+   "seed": 10025,
+   "params": {
+    "kind": "painting",
+    "n": 8
+   }
+  },
+  "level-03-s027": {
+   "level": 3,
+   "seed": 10026,
+   "params": {
+    "kind": "painting",
+    "n": 8
+   }
+  },
+  "level-03-s028": {
+   "level": 3,
+   "seed": 10027,
+   "params": {
+    "kind": "general",
+    "n": 8
+   }
+  },
+  "level-03-s029": {
+   "level": 3,
+   "seed": 10028,
+   "params": {
+    "kind": "general",
+    "n": 8
+   }
+  },
+  "level-03-s030": {
+   "level": 3,
+   "seed": 10029,
+   "params": {
+    "kind": "general",
+    "n": 8
+   }
+  },
+  "level-04-s031": {
+   "level": 4,
+   "seed": 10030,
+   "params": {
+    "kind": "sawing",
+    "n": 11
+   }
+  },
+  "level-04-s032": {
+   "level": 4,
+   "seed": 10031,
+   "params": {
+    "kind": "sawing",
+    "n": 11
+   }
+  },
+  "level-04-s033": {
+   "level": 4,
+   "seed": 10032,
+   "params": {
+    "kind": "sawing",
+    "n": 11
+   }
+  },
+  "level-04-s034": {
+   "level": 4,
+   "seed": 10033,
+   "params": {
+    "kind": "sawing",
+    "n": 11
+   }
+  },
+  "level-04-s035": {
+   "level": 4,
+   "seed": 10034,
+   "params": {
+    "kind": "painting",
+    "n": 11
+   }
+  },
+  "level-04-s036": {
+   "level": 4,
+   "seed": 10035,
+   "params": {
+    "kind": "painting",
+    "n": 11
+   }
+  },
+  "level-04-s037": {
+   "level": 4,
+   "seed": 10036,
+   "params": {
+    "kind": "painting",
+    "n": 11
+   }
+  },
+  "level-04-s038": {
+   "level": 4,
+   "seed": 10037,
+   "params": {
+    "kind": "general",
+    "n": 11
+   }
+  },
+  "level-04-s039": {
+   "level": 4,
+   "seed": 10038,
+   "params": {
+    "kind": "general",
+    "n": 11
+   }
+  },
+  "level-04-s040": {
+   "level": 4,
+   "seed": 10039,
+   "params": {
+    "kind": "general",
+    "n": 11
+   }
+  },
+  "level-05-s041": {
+   "level": 5,
+   "seed": 10040,
+   "params": {
+    "kind": "sawing",
+    "n": 14
+   }
+  },
+  "level-05-s042": {
+   "level": 5,
+   "seed": 10041,
+   "params": {
+    "kind": "sawing",
+    "n": 14
+   }
+  },
+  "level-05-s043": {
+   "level": 5,
+   "seed": 10042,
+   "params": {
+    "kind": "sawing",
+    "n": 14
+   }
+  },
+  "level-05-s044": {
+   "level": 5,
+   "seed": 10043,
+   "params": {
+    "kind": "sawing",
+    "n": 14
+   }
+  },
+  "level-05-s045": {
+   "level": 5,
+   "seed": 10044,
+   "params": {
+    "kind": "painting",
+    "n": 14
+   }
+  },
+  "level-05-s046": {
+   "level": 5,
+   "seed": 10045,
+   "params": {
+    "kind": "painting",
+    "n": 14
+   }
+  },
+  "level-05-s047": {
+   "level": 5,
+   "seed": 10046,
+   "params": {
+    "kind": "painting",
+    "n": 14
+   }
+  },
+  "level-05-s048": {
+   "level": 5,
+   "seed": 10047,
+   "params": {
+    "kind": "general",
+    "n": 14
+   }
+  },
+  "level-05-s049": {
+   "level": 5,
+   "seed": 10048,
+   "params": {
+    "kind": "general",
+    "n": 14
+   }
+  },
+  "level-05-s050": {
+   "level": 5,
+   "seed": 10049,
+   "params": {
+    "kind": "general",
+    "n": 14
+   }
+  },
+  "level-06-s051": {
+   "level": 6,
+   "seed": 10050,
+   "params": {
+    "kind": "sawing",
+    "n": 18
+   }
+  },
+  "level-06-s052": {
+   "level": 6,
+   "seed": 10051,
+   "params": {
+    "kind": "sawing",
+    "n": 18
+   }
+  },
+  "level-06-s053": {
+   "level": 6,
+   "seed": 10052,
+   "params": {
+    "kind": "sawing",
+    "n": 18
+   }
+  },
+  "level-06-s054": {
+   "level": 6,
+   "seed": 10053,
+   "params": {
+    "kind": "sawing",
+    "n": 18
+   }
+  },
+  "level-06-s055": {
+   "level": 6,
+   "seed": 10054,
+   "params": {
+    "kind": "painting",
+    "n": 18
+   }
+  },
+  "level-06-s056": {
+   "level": 6,
+   "seed": 10055,
+   "params": {
+    "kind": "painting",
+    "n": 18
+   }
+  },
+  "level-06-s057": {
+   "level": 6,
+   "seed": 10056,
+   "params": {
+    "kind": "painting",
+    "n": 18
+   }
+  },
+  "level-06-s058": {
+   "level": 6,
+   "seed": 10057,
+   "params": {
+    "kind": "general",
+    "n": 18
+   }
+  },
+  "level-06-s059": {
+   "level": 6,
+   "seed": 10058,
+   "params": {
+    "kind": "general",
+    "n": 18
+   }
+  },
+  "level-06-s060": {
+   "level": 6,
+   "seed": 10059,
+   "params": {
+    "kind": "general",
+    "n": 18
+   }
+  },
+  "level-07-s061": {
+   "level": 7,
+   "seed": 10060,
+   "params": {
+    "kind": "sawing",
+    "n": 23
+   }
+  },
+  "level-07-s062": {
+   "level": 7,
+   "seed": 10061,
+   "params": {
+    "kind": "sawing",
+    "n": 23
+   }
+  },
+  "level-07-s063": {
+   "level": 7,
+   "seed": 10062,
+   "params": {
+    "kind": "sawing",
+    "n": 23
+   }
+  },
+  "level-07-s064": {
+   "level": 7,
+   "seed": 10063,
+   "params": {
+    "kind": "sawing",
+    "n": 23
+   }
+  },
+  "level-07-s065": {
+   "level": 7,
+   "seed": 10064,
+   "params": {
+    "kind": "painting",
+    "n": 23
+   }
+  },
+  "level-07-s066": {
+   "level": 7,
+   "seed": 10065,
+   "params": {
+    "kind": "painting",
+    "n": 23
+   }
+  },
+  "level-07-s067": {
+   "level": 7,
+   "seed": 10066,
+   "params": {
+    "kind": "painting",
+    "n": 23
+   }
+  },
+  "level-07-s068": {
+   "level": 7,
+   "seed": 10067,
+   "params": {
+    "kind": "general",
+    "n": 23
+   }
+  },
+  "level-07-s069": {
+   "level": 7,
+   "seed": 10068,
+   "params": {
+    "kind": "general",
+    "n": 23
+   }
+  },
+  "level-07-s070": {
+   "level": 7,
+   "seed": 10069,
+   "params": {
+    "kind": "general",
+    "n": 23
+   }
+  },
+  "level-08-s071": {
+   "level": 8,
+   "seed": 10070,
+   "params": {
+    "kind": "sawing",
+    "n": 29
+   }
+  },
+  "level-08-s072": {
+   "level": 8,
+   "seed": 10071,
+   "params": {
+    "kind": "sawing",
+    "n": 29
+   }
+  },
+  "level-08-s073": {
+   "level": 8,
+   "seed": 10072,
+   "params": {
+    "kind": "sawing",
+    "n": 29
+   }
+  },
+  "level-08-s074": {
+   "level": 8,
+   "seed": 10073,
+   "params": {
+    "kind": "sawing",
+    "n": 29
+   }
+  },
+  "level-08-s075": {
+   "level": 8,
+   "seed": 10074,
+   "params": {
+    "kind": "painting",
+    "n": 29
+   }
+  },
+  "level-08-s076": {
+   "level": 8,
+   "seed": 10075,
+   "params": {
+    "kind": "painting",
+    "n": 29
+   }
+  },
+  "level-08-s077": {
+   "level": 8,
+   "seed": 10076,
+   "params": {
+    "kind": "painting",
+    "n": 29
+   }
+  },
+  "level-08-s078": {
+   "level": 8,
+   "seed": 10077,
+   "params": {
+    "kind": "general",
+    "n": 29
+   }
+  },
+  "level-08-s079": {
+   "level": 8,
+   "seed": 10078,
+   "params": {
+    "kind": "general",
+    "n": 29
+   }
+  },
+  "level-08-s080": {
+   "level": 8,
+   "seed": 10079,
+   "params": {
+    "kind": "general",
+    "n": 29
+   }
+  },
+  "level-09-s081": {
+   "level": 9,
+   "seed": 10080,
+   "params": {
+    "kind": "sawing",
+    "n": 37
+   }
+  },
+  "level-09-s082": {
+   "level": 9,
+   "seed": 10081,
+   "params": {
+    "kind": "sawing",
+    "n": 37
+   }
+  },
+  "level-09-s083": {
+   "level": 9,
+   "seed": 10082,
+   "params": {
+    "kind": "sawing",
+    "n": 37
+   }
+  },
+  "level-09-s084": {
+   "level": 9,
+   "seed": 10083,
+   "params": {
+    "kind": "sawing",
+    "n": 37
+   }
+  },
+  "level-09-s085": {
+   "level": 9,
+   "seed": 10084,
+   "params": {
+    "kind": "painting",
+    "n": 37
+   }
+  },
+  "level-09-s086": {
+   "level": 9,
+   "seed": 10085,
+   "params": {
+    "kind": "painting",
+    "n": 37
+   }
+  },
+  "level-09-s087": {
+   "level": 9,
+   "seed": 10086,
+   "params": {
+    "kind": "painting",
+    "n": 37
+   }
+  },
+  "level-09-s088": {
+   "level": 9,
+   "seed": 10087,
+   "params": {
+    "kind": "general",
+    "n": 37
+   }
+  },
+  "level-09-s089": {
+   "level": 9,
+   "seed": 10088,
+   "params": {
+    "kind": "general",
+    "n": 37
+   }
+  },
+  "level-09-s090": {
+   "level": 9,
+   "seed": 10089,
+   "params": {
+    "kind": "general",
+    "n": 37
+   }
+  },
+  "level-10-s091": {
+   "level": 10,
+   "seed": 10090,
+   "params": {
+    "kind": "sawing",
+    "n": 48
+   }
+  },
+  "level-10-s092": {
+   "level": 10,
+   "seed": 10091,
+   "params": {
+    "kind": "sawing",
+    "n": 48
+   }
+  },
+  "level-10-s093": {
+   "level": 10,
+   "seed": 10092,
+   "params": {
+    "kind": "sawing",
+    "n": 48
+   }
+  },
+  "level-10-s094": {
+   "level": 10,
+   "seed": 10093,
+   "params": {
+    "kind": "sawing",
+    "n": 48
+   }
+  },
+  "level-10-s095": {
+   "level": 10,
+   "seed": 10094,
+   "params": {
+    "kind": "painting",
+    "n": 48
+   }
+  },
+  "level-10-s096": {
+   "level": 10,
+   "seed": 10095,
+   "params": {
+    "kind": "painting",
+    "n": 48
+   }
+  },
+  "level-10-s097": {
+   "level": 10,
+   "seed": 10096,
+   "params": {
+    "kind": "painting",
+    "n": 48
+   }
+  },
+  "level-10-s098": {
+   "level": 10,
+   "seed": 10097,
+   "params": {
+    "kind": "general",
+    "n": 48
+   }
+  },
+  "level-10-s099": {
+   "level": 10,
+   "seed": 10098,
+   "params": {
+    "kind": "general",
+    "n": 48
+   }
+  },
+  "level-10-s100": {
+   "level": 10,
+   "seed": 10099,
+   "params": {
+    "kind": "general",
+    "n": 48
+   }
+  }
+ }
+}

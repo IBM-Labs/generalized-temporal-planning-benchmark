@@ -1,0 +1,293 @@
+{
+ "domain": "woodworking",
+ "problems": {
+  "train-01": {
+   "split": "train",
+   "seed": 1,
+   "params": {
+    "kind": "sawing",
+    "n": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 50.002
+   }
+  },
+  "train-02": {
+   "split": "train",
+   "seed": 2,
+   "params": {
+    "kind": "sawing",
+    "n": 4
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 90.00200000000001
+   }
+  },
+  "train-03": {
+   "split": "train",
+   "seed": 3,
+   "params": {
+    "kind": "sawing",
+    "n": 5
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 80.003
+   }
+  },
+  "train-04": {
+   "split": "train",
+   "seed": 4,
+   "params": {
+    "kind": "painting",
+    "n": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 74.00200000000001
+   }
+  },
+  "train-05": {
+   "split": "train",
+   "seed": 5,
+   "params": {
+    "kind": "painting",
+    "n": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 62.003
+   }
+  },
+  "train-06": {
+   "split": "train",
+   "seed": 6,
+   "params": {
+    "kind": "painting",
+    "n": 4
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 69.003
+   }
+  },
+  "train-07": {
+   "split": "train",
+   "seed": 7,
+   "params": {
+    "kind": "general",
+    "n": 3
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 113.001
+   }
+  },
+  "train-08": {
+   "split": "train",
+   "seed": 8,
+   "params": {
+    "kind": "general",
+    "n": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 98.003
+   }
+  },
+  "train-09": {
+   "split": "train",
+   "seed": 9,
+   "params": {
+    "kind": "general",
+    "n": 4
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 70.00399999999999
+   }
+  },
+  "train-10": {
+   "split": "train",
+   "seed": 10,
+   "params": {
+    "kind": "general",
+    "n": 5
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 115.003
+   }
+  },
+  "improve-01": {
+   "split": "improve",
+   "seed": 101,
+   "params": {
+    "kind": "sawing",
+    "n": 6
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 90.00200000000001
+   }
+  },
+  "improve-02": {
+   "split": "improve",
+   "seed": 102,
+   "params": {
+    "kind": "sawing",
+    "n": 7
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 120.003
+   }
+  },
+  "improve-03": {
+   "split": "improve",
+   "seed": 103,
+   "params": {
+    "kind": "sawing",
+    "n": 8
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 120.003
+   }
+  },
+  "improve-04": {
+   "split": "improve",
+   "seed": 104,
+   "params": {
+    "kind": "painting",
+    "n": 6
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 86.005
+   }
+  },
+  "improve-05": {
+   "split": "improve",
+   "seed": 105,
+   "params": {
+    "kind": "painting",
+    "n": 7
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 100.003
+   }
+  },
+  "improve-06": {
+   "split": "improve",
+   "seed": 106,
+   "params": {
+    "kind": "painting",
+    "n": 8
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 160.005
+   }
+  },
+  "improve-07": {
+   "split": "improve",
+   "seed": 107,
+   "params": {
+    "kind": "general",
+    "n": 6
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 141.006
+   }
+  },
+  "improve-08": {
+   "split": "improve",
+   "seed": 108,
+   "params": {
+    "kind": "general",
+    "n": 6
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 205.002
+   }
+  },
+  "improve-09": {
+   "split": "improve",
+   "seed": 109,
+   "params": {
+    "kind": "general",
+    "n": 7
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 148.008
+   }
+  },
+  "improve-10": {
+   "split": "improve",
+   "seed": 110,
+   "params": {
+    "kind": "general",
+    "n": 8
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 144.006
+   }
+  },
+  "probe-1": {
+   "split": "probe",
+   "seed": 90000,
+   "params": {
+    "kind": "general",
+    "n": 14
+   }
+  },
+  "probe-2": {
+   "split": "probe",
+   "seed": 90001,
+   "params": {
+    "kind": "general",
+    "n": 18
+   }
+  },
+  "probe-3": {
+   "split": "probe",
+   "seed": 90002,
+   "params": {
+    "kind": "general",
+    "n": 23
+   }
+  },
+  "probe-4": {
+   "split": "probe",
+   "seed": 90003,
+   "params": {
+    "kind": "general",
+    "n": 29
+   }
+  },
+  "probe-5": {
+   "split": "probe",
+   "seed": 90004,
+   "params": {
+    "kind": "general",
+    "n": 37
+   }
+  },
+  "probe-6": {
+   "split": "probe",
+   "seed": 90005,
+   "params": {
+    "kind": "general",
+    "n": 48
+   }
+  }
+ }
+}

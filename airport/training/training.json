@@ -1,0 +1,569 @@
+{
+ "domain": "airport",
+ "problems": {
+  "train-01": {
+   "split": "train",
+   "seed": 1,
+   "params": {
+    "planes": 2,
+    "runways": 1,
+    "long_runways": 1,
+    "gates": 1,
+    "closed_gates": 0,
+    "cleaners": 1,
+    "fuel_trucks": 1,
+    "freezing": false,
+    "de_icing_probability": 0.0,
+    "heavy_plane_fraction": 0.0,
+    "cleaning_probability": 0.0,
+    "chain_waves": 1,
+    "carry_over_fraction": 0.0,
+    "fuel_plane_capacity": 7000,
+    "fuel_plane_level": 1000,
+    "fuel_truck_capacity": 5000,
+    "min_fuel_needed": 500,
+    "max_fuel_needed": 2000,
+    "fueling_speed": 100
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 78.0032
+   }
+  },
+  "train-02": {
+   "split": "train",
+   "seed": 2,
+   "params": {
+    "planes": 3,
+    "runways": 2,
+    "long_runways": 1,
+    "gates": 2,
+    "closed_gates": 0,
+    "cleaners": 1,
+    "fuel_trucks": 1,
+    "freezing": true,
+    "de_icing_probability": 0.6,
+    "heavy_plane_fraction": 0.3,
+    "cleaning_probability": 1.0,
+    "chain_waves": 3,
+    "carry_over_fraction": 0.25,
+    "fuel_plane_capacity": 7000,
+    "fuel_plane_level": 1000,
+    "fuel_truck_capacity": 5000,
+    "min_fuel_needed": 500,
+    "max_fuel_needed": 2000,
+    "fueling_speed": 100
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 133.5632
+   }
+  },
+  "train-03": {
+   "split": "train",
+   "seed": 3,
+   "params": {
+    "planes": 4,
+    "runways": 2,
+    "long_runways": 1,
+    "gates": 2,
+    "closed_gates": 0,
+    "cleaners": 1,
+    "fuel_trucks": 1,
+    "freezing": false,
+    "de_icing_probability": 0.0,
+    "heavy_plane_fraction": 0.5,
+    "cleaning_probability": 0.5,
+    "chain_waves": 3,
+    "carry_over_fraction": 0.25,
+    "fuel_plane_capacity": 7000,
+    "fuel_plane_level": 1000,
+    "fuel_truck_capacity": 5000,
+    "min_fuel_needed": 500,
+    "max_fuel_needed": 2000,
+    "fueling_speed": 100
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 162.495
+   }
+  },
+  "train-04": {
+   "split": "train",
+   "seed": 4,
+   "params": {
+    "planes": 4,
+    "runways": 3,
+    "long_runways": 1,
+    "gates": 3,
+    "closed_gates": 1,
+    "cleaners": 2,
+    "fuel_trucks": 2,
+    "freezing": true,
+    "de_icing_probability": 1.0,
+    "heavy_plane_fraction": 0.25,
+    "cleaning_probability": 0.6,
+    "chain_waves": 3,
+    "carry_over_fraction": 0.25,
+    "fuel_plane_capacity": 7000,
+    "fuel_plane_level": 1000,
+    "fuel_truck_capacity": 5000,
+    "min_fuel_needed": 500,
+    "max_fuel_needed": 2000,
+    "fueling_speed": 100
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 121.0038
+   }
+  },
+  "train-05": {
+   "split": "train",
+   "seed": 5,
+   "params": {
+    "planes": 5,
+    "runways": 2,
+    "long_runways": 1,
+    "gates": 2,
+    "closed_gates": 0,
+    "cleaners": 1,
+    "fuel_trucks": 1,
+    "freezing": false,
+    "de_icing_probability": 0.0,
+    "heavy_plane_fraction": 0.0,
+    "cleaning_probability": 0.0,
+    "chain_waves": 3,
+    "carry_over_fraction": 0.25,
+    "fuel_plane_capacity": 7000,
+    "fuel_plane_level": 1000,
+    "fuel_truck_capacity": 2500,
+    "min_fuel_needed": 500,
+    "max_fuel_needed": 2000,
+    "fueling_speed": 100
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 192.253
+   }
+  },
+  "train-06": {
+   "split": "train",
+   "seed": 6,
+   "params": {
+    "planes": 6,
+    "runways": 3,
+    "long_runways": 1,
+    "gates": 4,
+    "closed_gates": 2,
+    "cleaners": 1,
+    "fuel_trucks": 2,
+    "freezing": false,
+    "de_icing_probability": 0.0,
+    "heavy_plane_fraction": 0.5,
+    "cleaning_probability": 0.0,
+    "carry_over_fraction": 0.34
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 163.0064
+   }
+  },
+  "train-07": {
+   "split": "train",
+   "seed": 7,
+   "params": {
+    "planes": 3,
+    "runways": 2,
+    "long_runways": 1,
+    "gates": 2,
+    "closed_gates": 0,
+    "cleaners": 1,
+    "fuel_trucks": 1,
+    "freezing": false,
+    "de_icing_probability": 0.0,
+    "heavy_plane_fraction": 0.0,
+    "cleaning_probability": 1.0
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 97.9522
+   }
+  },
+  "train-08": {
+   "split": "train",
+   "seed": 8,
+   "params": {
+    "planes": 4,
+    "runways": 2,
+    "long_runways": 1,
+    "gates": 3,
+    "closed_gates": 0,
+    "cleaners": 1,
+    "fuel_trucks": 2,
+    "freezing": true,
+    "de_icing_probability": 0.6,
+    "heavy_plane_fraction": 0.0,
+    "cleaning_probability": 0.0
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 90.0824
+   }
+  },
+  "train-09": {
+   "split": "train",
+   "seed": 9,
+   "params": {
+    "planes": 4,
+    "runways": 3,
+    "long_runways": 1,
+    "gates": 3,
+    "closed_gates": 1,
+    "cleaners": 1,
+    "fuel_trucks": 1,
+    "freezing": true,
+    "de_icing_probability": 0.8,
+    "heavy_plane_fraction": 0.5,
+    "cleaning_probability": 1.0
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 168.7338
+   }
+  },
+  "train-10": {
+   "split": "train",
+   "seed": 10,
+   "params": {
+    "planes": 5,
+    "runways": 3,
+    "long_runways": 1,
+    "gates": 3,
+    "closed_gates": 0,
+    "cleaners": 2,
+    "fuel_trucks": 2,
+    "freezing": true,
+    "de_icing_probability": 0.5,
+    "heavy_plane_fraction": 0.3,
+    "cleaning_probability": 0.5
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 223.0354
+   }
+  },
+  "improve-01": {
+   "split": "improve",
+   "seed": 101,
+   "params": {
+    "planes": 6,
+    "runways": 10,
+    "long_runways": 2,
+    "gates": 4,
+    "closed_gates": 0,
+    "cleaners": 2,
+    "fuel_trucks": 3,
+    "freezing": false,
+    "de_icing_probability": 0.0,
+    "heavy_plane_fraction": 0.3,
+    "cleaning_probability": 0.5
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 156.9942
+   }
+  },
+  "improve-02": {
+   "split": "improve",
+   "seed": 102,
+   "params": {
+    "planes": 7,
+    "runways": 10,
+    "long_runways": 2,
+    "gates": 4,
+    "closed_gates": 0,
+    "cleaners": 2,
+    "fuel_trucks": 3,
+    "freezing": true,
+    "de_icing_probability": 0.6,
+    "heavy_plane_fraction": 0.3,
+    "cleaning_probability": 0.0
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 194.5746
+   }
+  },
+  "improve-03": {
+   "split": "improve",
+   "seed": 103,
+   "params": {
+    "planes": 7,
+    "runways": 10,
+    "long_runways": 2,
+    "gates": 4,
+    "closed_gates": 2,
+    "cleaners": 2,
+    "fuel_trucks": 3,
+    "freezing": true,
+    "de_icing_probability": 0.8,
+    "heavy_plane_fraction": 0.5,
+    "cleaning_probability": 1.0
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 196.006
+   }
+  },
+  "improve-04": {
+   "split": "improve",
+   "seed": 104,
+   "params": {
+    "planes": 6,
+    "runways": 10,
+    "long_runways": 2,
+    "gates": 4,
+    "closed_gates": 0,
+    "cleaners": 2,
+    "fuel_trucks": 3,
+    "freezing": false,
+    "de_icing_probability": 0.0,
+    "heavy_plane_fraction": 0.0,
+    "cleaning_probability": 0.0
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 147.134
+   }
+  },
+  "improve-05": {
+   "split": "improve",
+   "seed": 105,
+   "params": {
+    "planes": 6,
+    "runways": 10,
+    "long_runways": 2,
+    "gates": 4,
+    "closed_gates": 0,
+    "cleaners": 2,
+    "fuel_trucks": 3,
+    "freezing": false,
+    "de_icing_probability": 0.0,
+    "heavy_plane_fraction": 0.0,
+    "cleaning_probability": 1.0
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 154.0046
+   }
+  },
+  "improve-06": {
+   "split": "improve",
+   "seed": 106,
+   "params": {
+    "planes": 7,
+    "runways": 10,
+    "long_runways": 2,
+    "gates": 4,
+    "closed_gates": 0,
+    "cleaners": 2,
+    "fuel_trucks": 3,
+    "freezing": true,
+    "de_icing_probability": 0.6,
+    "heavy_plane_fraction": 0.0,
+    "cleaning_probability": 0.0
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 166.9634
+   }
+  },
+  "improve-07": {
+   "split": "improve",
+   "seed": 107,
+   "params": {
+    "planes": 7,
+    "runways": 10,
+    "long_runways": 2,
+    "gates": 4,
+    "closed_gates": 0,
+    "cleaners": 2,
+    "fuel_trucks": 3,
+    "freezing": false,
+    "de_icing_probability": 0.0,
+    "heavy_plane_fraction": 0.5,
+    "cleaning_probability": 0.0
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 195.1946
+   }
+  },
+  "improve-08": {
+   "split": "improve",
+   "seed": 108,
+   "params": {
+    "planes": 7,
+    "runways": 10,
+    "long_runways": 2,
+    "gates": 4,
+    "closed_gates": 2,
+    "cleaners": 2,
+    "fuel_trucks": 3,
+    "freezing": false,
+    "de_icing_probability": 0.0,
+    "heavy_plane_fraction": 0.5,
+    "cleaning_probability": 0.0
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 175.9454
+   }
+  },
+  "improve-09": {
+   "split": "improve",
+   "seed": 109,
+   "params": {
+    "planes": 8,
+    "runways": 10,
+    "long_runways": 2,
+    "gates": 4,
+    "closed_gates": 1,
+    "cleaners": 2,
+    "fuel_trucks": 3,
+    "freezing": true,
+    "de_icing_probability": 0.5,
+    "heavy_plane_fraction": 0.3,
+    "cleaning_probability": 0.5
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 185.0126
+   }
+  },
+  "improve-10": {
+   "split": "improve",
+   "seed": 110,
+   "params": {
+    "planes": 8,
+    "runways": 6,
+    "long_runways": 1,
+    "gates": 4,
+    "closed_gates": 0,
+    "cleaners": 2,
+    "fuel_trucks": 2,
+    "freezing": true,
+    "de_icing_probability": 0.5,
+    "heavy_plane_fraction": 0.3,
+    "cleaning_probability": 0.5,
+    "fuel_truck_capacity": 2500
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 279.9572
+   }
+  },
+  "probe-1": {
+   "split": "probe",
+   "seed": 90000,
+   "params": {
+    "planes": 10,
+    "runways": 10,
+    "long_runways": 2,
+    "gates": 4,
+    "closed_gates": 0,
+    "cleaners": 2,
+    "fuel_trucks": 3,
+    "freezing": true,
+    "de_icing_probability": 0.5,
+    "heavy_plane_fraction": 0.3,
+    "cleaning_probability": 0.5
+   }
+  },
+  "probe-2": {
+   "split": "probe",
+   "seed": 90001,
+   "params": {
+    "planes": 14,
+    "runways": 10,
+    "long_runways": 2,
+    "gates": 5,
+    "closed_gates": 1,
+    "cleaners": 2,
+    "fuel_trucks": 3,
+    "freezing": true,
+    "de_icing_probability": 0.5,
+    "heavy_plane_fraction": 0.3,
+    "cleaning_probability": 0.5
+   }
+  },
+  "probe-3": {
+   "split": "probe",
+   "seed": 90002,
+   "params": {
+    "planes": 20,
+    "runways": 10,
+    "long_runways": 3,
+    "gates": 6,
+    "closed_gates": 0,
+    "cleaners": 3,
+    "fuel_trucks": 4,
+    "freezing": true,
+    "de_icing_probability": 0.5,
+    "heavy_plane_fraction": 0.3,
+    "cleaning_probability": 0.5
+   }
+  },
+  "probe-4": {
+   "split": "probe",
+   "seed": 90003,
+   "params": {
+    "planes": 28,
+    "runways": 12,
+    "long_runways": 3,
+    "gates": 8,
+    "closed_gates": 2,
+    "cleaners": 3,
+    "fuel_trucks": 4,
+    "freezing": true,
+    "de_icing_probability": 0.5,
+    "heavy_plane_fraction": 0.3,
+    "cleaning_probability": 0.5
+   }
+  },
+  "probe-5": {
+   "split": "probe",
+   "seed": 90004,
+   "params": {
+    "planes": 36,
+    "runways": 12,
+    "long_runways": 3,
+    "gates": 10,
+    "closed_gates": 0,
+    "cleaners": 4,
+    "fuel_trucks": 5,
+    "freezing": true,
+    "de_icing_probability": 0.5,
+    "heavy_plane_fraction": 0.3,
+    "cleaning_probability": 0.5
+   }
+  },
+  "probe-6": {
+   "split": "probe",
+   "seed": 90005,
+   "params": {
+    "planes": 50,
+    "runways": 14,
+    "long_runways": 4,
+    "gates": 14,
+    "closed_gates": 2,
+    "cleaners": 4,
+    "fuel_trucks": 6,
+    "freezing": true,
+    "de_icing_probability": 0.5,
+    "heavy_plane_fraction": 0.3,
+    "cleaning_probability": 0.5
+   }
+  }
+ }
+}

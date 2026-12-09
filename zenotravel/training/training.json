@@ -1,0 +1,319 @@
+{
+ "domain": "zenotravel",
+ "problems": {
+  "train-01": {
+   "split": "train",
+   "seed": 1,
+   "params": {
+    "c": 3,
+    "a": 1,
+    "p": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 4.369
+   }
+  },
+  "train-02": {
+   "split": "train",
+   "seed": 2,
+   "params": {
+    "c": 3,
+    "a": 1,
+    "p": 3
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 13.3142
+   }
+  },
+  "train-03": {
+   "split": "train",
+   "seed": 3,
+   "params": {
+    "c": 3,
+    "a": 2,
+    "p": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 23.597
+   }
+  },
+  "train-04": {
+   "split": "train",
+   "seed": 4,
+   "params": {
+    "c": 3,
+    "a": 2,
+    "p": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 22.8
+   }
+  },
+  "train-05": {
+   "split": "train",
+   "seed": 5,
+   "params": {
+    "c": 3,
+    "a": 2,
+    "p": 4
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 15.889999999999999
+   }
+  },
+  "train-06": {
+   "split": "train",
+   "seed": 6,
+   "params": {
+    "c": 4,
+    "a": 1,
+    "p": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 22.512
+   }
+  },
+  "train-07": {
+   "split": "train",
+   "seed": 7,
+   "params": {
+    "c": 4,
+    "a": 2,
+    "p": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 13.302999999999999
+   }
+  },
+  "train-08": {
+   "split": "train",
+   "seed": 8,
+   "params": {
+    "c": 4,
+    "a": 2,
+    "p": 4
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 18.183
+   }
+  },
+  "train-09": {
+   "split": "train",
+   "seed": 9,
+   "params": {
+    "c": 4,
+    "a": 2,
+    "p": 5
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 23.499000000000002
+   }
+  },
+  "train-10": {
+   "split": "train",
+   "seed": 10,
+   "params": {
+    "c": 5,
+    "a": 2,
+    "p": 4
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 11.055
+   }
+  },
+  "improve-01": {
+   "split": "improve",
+   "seed": 101,
+   "params": {
+    "c": 5,
+    "a": 3,
+    "p": 6
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 14.276
+   }
+  },
+  "improve-02": {
+   "split": "improve",
+   "seed": 102,
+   "params": {
+    "c": 5,
+    "a": 3,
+    "p": 7
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 76.3565
+   }
+  },
+  "improve-03": {
+   "split": "improve",
+   "seed": 103,
+   "params": {
+    "c": 5,
+    "a": 3,
+    "p": 8
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 30.237000000000002
+   }
+  },
+  "improve-04": {
+   "split": "improve",
+   "seed": 104,
+   "params": {
+    "c": 6,
+    "a": 3,
+    "p": 7
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 107.115
+   }
+  },
+  "improve-05": {
+   "split": "improve",
+   "seed": 105,
+   "params": {
+    "c": 6,
+    "a": 3,
+    "p": 8
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 19.18
+   }
+  },
+  "improve-06": {
+   "split": "improve",
+   "seed": 106,
+   "params": {
+    "c": 6,
+    "a": 3,
+    "p": 10
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 44.515
+   }
+  },
+  "improve-07": {
+   "split": "improve",
+   "seed": 107,
+   "params": {
+    "c": 7,
+    "a": 3,
+    "p": 9
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 67.8771
+   }
+  },
+  "improve-08": {
+   "split": "improve",
+   "seed": 108,
+   "params": {
+    "c": 7,
+    "a": 4,
+    "p": 10
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 33.114
+   }
+  },
+  "improve-09": {
+   "split": "improve",
+   "seed": 109,
+   "params": {
+    "c": 8,
+    "a": 4,
+    "p": 10
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 21.047
+   }
+  },
+  "improve-10": {
+   "split": "improve",
+   "seed": 110,
+   "params": {
+    "c": 8,
+    "a": 4,
+    "p": 12
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 88.8364
+   }
+  },
+  "probe-1": {
+   "split": "probe",
+   "seed": 90000,
+   "params": {
+    "c": 16,
+    "a": 5,
+    "p": 25
+   }
+  },
+  "probe-2": {
+   "split": "probe",
+   "seed": 90001,
+   "params": {
+    "c": 20,
+    "a": 7,
+    "p": 40
+   }
+  },
+  "probe-3": {
+   "split": "probe",
+   "seed": 90002,
+   "params": {
+    "c": 25,
+    "a": 10,
+    "p": 60
+   }
+  },
+  "probe-4": {
+   "split": "probe",
+   "seed": 90003,
+   "params": {
+    "c": 30,
+    "a": 15,
+    "p": 100
+   }
+  },
+  "probe-5": {
+   "split": "probe",
+   "seed": 90004,
+   "params": {
+    "c": 45,
+    "a": 25,
+    "p": 180
+   }
+  },
+  "probe-6": {
+   "split": "probe",
+   "seed": 90005,
+   "params": {
+    "c": 60,
+    "a": 40,
+    "p": 300
+   }
+  }
+ }
+}

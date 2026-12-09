@@ -1,0 +1,319 @@
+{
+ "domain": "map-analyzer",
+ "problems": {
+  "train-01": {
+   "split": "train",
+   "seed": 1,
+   "params": {
+    "rows": 2,
+    "cars": 1,
+    "garages": 1
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 96.4008
+   }
+  },
+  "train-02": {
+   "split": "train",
+   "seed": 2,
+   "params": {
+    "rows": 2,
+    "cars": 2,
+    "garages": 1
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 59.6673
+   }
+  },
+  "train-03": {
+   "split": "train",
+   "seed": 3,
+   "params": {
+    "rows": 2,
+    "cars": 2,
+    "garages": 2
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 355.6673
+   }
+  },
+  "train-04": {
+   "split": "train",
+   "seed": 4,
+   "params": {
+    "rows": 3,
+    "cars": 1,
+    "garages": 1
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 160.201
+   }
+  },
+  "train-05": {
+   "split": "train",
+   "seed": 5,
+   "params": {
+    "rows": 3,
+    "cars": 2,
+    "garages": 1
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 573.0008
+   }
+  },
+  "train-06": {
+   "split": "train",
+   "seed": 6,
+   "params": {
+    "rows": 3,
+    "cars": 2,
+    "garages": 2
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 492.0018
+   }
+  },
+  "train-07": {
+   "split": "train",
+   "seed": 7,
+   "params": {
+    "rows": 3,
+    "cars": 3,
+    "garages": 1
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 1222.7526
+   }
+  },
+  "train-08": {
+   "split": "train",
+   "seed": 1008,
+   "params": {
+    "rows": 3,
+    "cars": 3,
+    "garages": 2
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 1181.3027
+   }
+  },
+  "train-09": {
+   "split": "train",
+   "seed": 9,
+   "params": {
+    "rows": 3,
+    "cars": 4,
+    "garages": 2
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 909.0021
+   }
+  },
+  "train-10": {
+   "split": "train",
+   "seed": 10,
+   "params": {
+    "rows": 3,
+    "cars": 4,
+    "garages": 2
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 546.0012
+   }
+  },
+  "improve-01": {
+   "split": "improve",
+   "seed": 101,
+   "params": {
+    "rows": 4,
+    "cars": 2,
+    "garages": 2
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 512.5006000000001
+   }
+  },
+  "improve-02": {
+   "split": "improve",
+   "seed": 1102,
+   "params": {
+    "rows": 4,
+    "cars": 3,
+    "garages": 2
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 1558.1699
+   }
+  },
+  "improve-03": {
+   "split": "improve",
+   "seed": 103,
+   "params": {
+    "rows": 4,
+    "cars": 3,
+    "garages": 3
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 926.5022
+   }
+  },
+  "improve-04": {
+   "split": "improve",
+   "seed": 104,
+   "params": {
+    "rows": 4,
+    "cars": 4,
+    "garages": 2
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 1522.6025
+   }
+  },
+  "improve-05": {
+   "split": "improve",
+   "seed": 105,
+   "params": {
+    "rows": 4,
+    "cars": 4,
+    "garages": 3
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 1064.4026
+   }
+  },
+  "improve-06": {
+   "split": "improve",
+   "seed": 106,
+   "params": {
+    "rows": 5,
+    "cars": 2,
+    "garages": 2
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 1150.7531
+   }
+  },
+  "improve-07": {
+   "split": "improve",
+   "seed": 107,
+   "params": {
+    "rows": 5,
+    "cars": 3,
+    "garages": 2
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 3059.781
+   }
+  },
+  "improve-08": {
+   "split": "improve",
+   "seed": 108,
+   "params": {
+    "rows": 5,
+    "cars": 3,
+    "garages": 3
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 1338.4205
+   }
+  },
+  "improve-09": {
+   "split": "improve",
+   "seed": 1109,
+   "params": {
+    "rows": 5,
+    "cars": 4,
+    "garages": 2
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 1662.1285
+   }
+  },
+  "improve-10": {
+   "split": "improve",
+   "seed": 2110,
+   "params": {
+    "rows": 5,
+    "cars": 4,
+    "garages": 3
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 1190.7881
+   }
+  },
+  "probe-1": {
+   "split": "probe",
+   "seed": 90000,
+   "params": {
+    "rows": 8,
+    "cars": 6,
+    "garages": 3
+   }
+  },
+  "probe-2": {
+   "split": "probe",
+   "seed": 90001,
+   "params": {
+    "rows": 10,
+    "cars": 8,
+    "garages": 4
+   }
+  },
+  "probe-3": {
+   "split": "probe",
+   "seed": 90002,
+   "params": {
+    "rows": 12,
+    "cars": 10,
+    "garages": 4
+   }
+  },
+  "probe-4": {
+   "split": "probe",
+   "seed": 90003,
+   "params": {
+    "rows": 14,
+    "cars": 12,
+    "garages": 5
+   }
+  },
+  "probe-5": {
+   "split": "probe",
+   "seed": 90004,
+   "params": {
+    "rows": 17,
+    "cars": 14,
+    "garages": 5
+   }
+  },
+  "probe-6": {
+   "split": "probe",
+   "seed": 90005,
+   "params": {
+    "rows": 20,
+    "cars": 16,
+    "garages": 6
+   }
+  }
+ }
+}

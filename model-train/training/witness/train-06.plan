@@ -1,0 +1,5 @@
+0.00: (change-switch-exit sw12 seg-hor1b seg-hor2b) [10]
+10.01: (update-head-segment-to-empty-segment train1 seg-hor1a seg-hor2b sw12) [1]
+11.02: (advance-tail-to-switch-for-leading-train train1 seg-hor2b seg-hor1a) [40]
+51.03: (update-tail-segment-leaving-empty-segment train1 seg-hor1a seg-hor2b sw12) [1]
+52.04: (advance-head-to-switch train1 seg-hor2b seg-hor2b) [10]

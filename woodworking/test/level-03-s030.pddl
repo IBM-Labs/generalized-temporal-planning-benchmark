@@ -1,0 +1,137 @@
+; woodworking task with 8 parts
+; Machines:
+;   1 highspeed-saw
+;   1 glazer
+;   2 grinder
+;   1 immersion-varnisher
+;   1 planer
+;   3 saw
+;   2 spray-varnisher
+; random seed: 189995
+
+(define (problem level-03-s030)
+  (:domain woodworking)
+  (:objects
+    highspeed-saw0 - highspeed-saw
+    glazer0 - glazer
+    grinder0 grinder1 - grinder
+    immersion-varnisher0 - immersion-varnisher
+    planer0 - planer
+    saw0 saw1 saw2 - saw
+    spray-varnisher0 spray-varnisher1 - spray-varnisher
+    black white red green blue mauve - acolour
+    pine mahogany - awood
+    p0 p1 p2 p3 p4 p5 p6 p7 - part
+    b0 b1 - board
+  )
+  (:init
+    (grind-treatment-change varnished colourfragments)
+    (grind-treatment-change glazed untreated)
+    (grind-treatment-change untreated untreated)
+    (grind-treatment-change colourfragments untreated)
+    (is-smooth smooth)
+    (is-smooth verysmooth)
+    (idle highspeed-saw0)
+    (empty highspeed-saw0)
+    (idle glazer0)
+    (has-colour glazer0 white)
+    (has-colour glazer0 red)
+    (has-colour glazer0 blue)
+    (idle grinder0)
+    (idle grinder1)
+    (idle immersion-varnisher0)
+    (has-colour immersion-varnisher0 mauve)
+    (has-colour immersion-varnisher0 red)
+    (has-colour immersion-varnisher0 blue)
+    (idle planer0)
+    (idle saw0)
+    (idle saw1)
+    (idle saw2)
+    (idle spray-varnisher0)
+    (has-colour spray-varnisher0 mauve)
+    (has-colour spray-varnisher0 blue)
+    (idle spray-varnisher1)
+    (has-colour spray-varnisher1 mauve)
+    (has-colour spray-varnisher1 red)
+    (has-colour spray-varnisher1 blue)
+    (available p0)
+    (treatment p0 colourfragments)
+    (surface-condition p0 verysmooth)
+    (wood p0 mahogany)
+    (colour p0 black)
+    (= (goal-size p0) 11)
+    (available p1)
+    (treatment p1 glazed)
+    (surface-condition p1 verysmooth)
+    (wood p1 mahogany)
+    (colour p1 white)
+    (= (goal-size p1) 7)
+    (unused p2)
+    (= (goal-size p2) 6)
+    (available p3)
+    (treatment p3 glazed)
+    (surface-condition p3 rough)
+    (wood p3 pine)
+    (colour p3 green)
+    (= (goal-size p3) 9)
+    (unused p4)
+    (= (goal-size p4) 11)
+    (unused p5)
+    (= (goal-size p5) 9)
+    (available p6)
+    (treatment p6 colourfragments)
+    (surface-condition p6 verysmooth)
+    (wood p6 mahogany)
+    (colour p6 white)
+    (= (goal-size p6) 5)
+    (available p7)
+    (treatment p7 colourfragments)
+    (surface-condition p7 verysmooth)
+    (wood p7 pine)
+    (colour p7 red)
+    (= (goal-size p7) 11)
+    (= (board-size b0) 21)
+    (wood b0 pine)
+    (surface-condition b0 smooth)
+    (available b0)
+    (= (board-size b1) 11)
+    (wood b1 mahogany)
+    (surface-condition b1 rough)
+    (available b1)
+  )
+  (:goal
+    (and
+      (available p0)
+      (colour p0 mauve)
+      (treatment p0 varnished)
+      (surface-condition p0 verysmooth)
+      (wood p0 mahogany)
+      (available p1)
+      (treatment p1 varnished)
+      (surface-condition p1 smooth)
+      (available p2)
+      (colour p2 white)
+      (treatment p2 glazed)
+      (surface-condition p2 verysmooth)
+      (wood p2 pine)
+      (available p3)
+      (colour p3 blue)
+      (treatment p3 varnished)
+      (surface-condition p3 verysmooth)
+      (wood p3 pine)
+      (available p4)
+      (colour p4 blue)
+      (wood p4 pine)
+      (available p5)
+      (surface-condition p5 verysmooth)
+      (wood p5 mahogany)
+      (available p6)
+      (colour p6 red)
+      (surface-condition p6 smooth)
+      (available p7)
+      (surface-condition p7 smooth)
+      (wood p7 pine)
+    )
+  )
+  (:metric minimize (total-time))
+)

@@ -1,0 +1,725 @@
+(define (problem level-07-s08)
+  (:domain model-train-time-metric)
+  (:objects
+    seg-hor-back - segment
+    seg-hor10a - segment
+    seg-hor10b - segment
+    seg-hor11a - segment
+    seg-hor11b - segment
+    seg-hor12a - segment
+    seg-hor12b - segment
+    seg-hor13a - segment
+    seg-hor13b - segment
+    seg-hor14a - segment
+    seg-hor14b - segment
+    seg-hor15a - segment
+    seg-hor15b - segment
+    seg-hor16a - segment
+    seg-hor16b - segment
+    seg-hor17a - segment
+    seg-hor17b - segment
+    seg-hor18a - segment
+    seg-hor18b - segment
+    seg-hor19a - segment
+    seg-hor19b - segment
+    seg-hor1a - segment
+    seg-hor1b - segment
+    seg-hor20a - segment
+    seg-hor20b - segment
+    seg-hor2a - segment
+    seg-hor2b - segment
+    seg-hor3a - segment
+    seg-hor3b - segment
+    seg-hor4a - segment
+    seg-hor4b - segment
+    seg-hor5a - segment
+    seg-hor5b - segment
+    seg-hor6a - segment
+    seg-hor6b - segment
+    seg-hor7a - segment
+    seg-hor7b - segment
+    seg-hor8a - segment
+    seg-hor8b - segment
+    seg-hor9a - segment
+    seg-hor9b - segment
+    seg-left1 - segment
+    seg-left10 - segment
+    seg-left11 - segment
+    seg-left12 - segment
+    seg-left13 - segment
+    seg-left14 - segment
+    seg-left15 - segment
+    seg-left16 - segment
+    seg-left17 - segment
+    seg-left18 - segment
+    seg-left19 - segment
+    seg-left2 - segment
+    seg-left3 - segment
+    seg-left4 - segment
+    seg-left5 - segment
+    seg-left6 - segment
+    seg-left7 - segment
+    seg-left8 - segment
+    seg-left9 - segment
+    seg-right1 - segment
+    seg-right10 - segment
+    seg-right11 - segment
+    seg-right12 - segment
+    seg-right13 - segment
+    seg-right14 - segment
+    seg-right15 - segment
+    seg-right16 - segment
+    seg-right17 - segment
+    seg-right18 - segment
+    seg-right19 - segment
+    seg-right2 - segment
+    seg-right3 - segment
+    seg-right4 - segment
+    seg-right5 - segment
+    seg-right6 - segment
+    seg-right7 - segment
+    seg-right8 - segment
+    seg-right9 - segment
+    sw-left1 - switch
+    sw-left10 - switch
+    sw-left11 - switch
+    sw-left12 - switch
+    sw-left13 - switch
+    sw-left14 - switch
+    sw-left15 - switch
+    sw-left16 - switch
+    sw-left17 - switch
+    sw-left18 - switch
+    sw-left19 - switch
+    sw-left2 - switch
+    sw-left20 - switch
+    sw-left3 - switch
+    sw-left4 - switch
+    sw-left5 - switch
+    sw-left6 - switch
+    sw-left7 - switch
+    sw-left8 - switch
+    sw-left9 - switch
+    sw-right1 - switch
+    sw-right10 - switch
+    sw-right11 - switch
+    sw-right12 - switch
+    sw-right13 - switch
+    sw-right14 - switch
+    sw-right15 - switch
+    sw-right16 - switch
+    sw-right17 - switch
+    sw-right18 - switch
+    sw-right19 - switch
+    sw-right2 - switch
+    sw-right20 - switch
+    sw-right3 - switch
+    sw-right4 - switch
+    sw-right5 - switch
+    sw-right6 - switch
+    sw-right7 - switch
+    sw-right8 - switch
+    sw-right9 - switch
+    sw1112 - switch
+    sw12 - switch
+    sw1314 - switch
+    sw1516 - switch
+    sw1718 - switch
+    sw1920 - switch
+    sw34 - switch
+    sw56 - switch
+    sw78 - switch
+    sw910 - switch
+    train10 - train
+    train12 - train
+    train14 - train
+    train15 - train
+    train16 - train
+    train17 - train
+    train20 - train
+    train3 - train
+    train4 - train
+    train6 - train
+    train7 - train
+    train9 - train
+  )
+  (:init
+    (= (SEGMENT-LENGTH seg-hor-back) 123)
+    (= (SEGMENT-LENGTH seg-hor10a) 50)
+    (= (SEGMENT-LENGTH seg-hor10b) 50)
+    (= (SEGMENT-LENGTH seg-hor11a) 50)
+    (= (SEGMENT-LENGTH seg-hor11b) 50)
+    (= (SEGMENT-LENGTH seg-hor12a) 50)
+    (= (SEGMENT-LENGTH seg-hor12b) 50)
+    (= (SEGMENT-LENGTH seg-hor13a) 50)
+    (= (SEGMENT-LENGTH seg-hor13b) 50)
+    (= (SEGMENT-LENGTH seg-hor14a) 50)
+    (= (SEGMENT-LENGTH seg-hor14b) 50)
+    (= (SEGMENT-LENGTH seg-hor15a) 50)
+    (= (SEGMENT-LENGTH seg-hor15b) 50)
+    (= (SEGMENT-LENGTH seg-hor16a) 50)
+    (= (SEGMENT-LENGTH seg-hor16b) 50)
+    (= (SEGMENT-LENGTH seg-hor17a) 50)
+    (= (SEGMENT-LENGTH seg-hor17b) 50)
+    (= (SEGMENT-LENGTH seg-hor18a) 50)
+    (= (SEGMENT-LENGTH seg-hor18b) 50)
+    (= (SEGMENT-LENGTH seg-hor19a) 50)
+    (= (SEGMENT-LENGTH seg-hor19b) 50)
+    (= (SEGMENT-LENGTH seg-hor1a) 50)
+    (= (SEGMENT-LENGTH seg-hor1b) 50)
+    (= (SEGMENT-LENGTH seg-hor20a) 50)
+    (= (SEGMENT-LENGTH seg-hor20b) 50)
+    (= (SEGMENT-LENGTH seg-hor2a) 50)
+    (= (SEGMENT-LENGTH seg-hor2b) 50)
+    (= (SEGMENT-LENGTH seg-hor3a) 50)
+    (= (SEGMENT-LENGTH seg-hor3b) 50)
+    (= (SEGMENT-LENGTH seg-hor4a) 50)
+    (= (SEGMENT-LENGTH seg-hor4b) 50)
+    (= (SEGMENT-LENGTH seg-hor5a) 50)
+    (= (SEGMENT-LENGTH seg-hor5b) 50)
+    (= (SEGMENT-LENGTH seg-hor6a) 50)
+    (= (SEGMENT-LENGTH seg-hor6b) 50)
+    (= (SEGMENT-LENGTH seg-hor7a) 50)
+    (= (SEGMENT-LENGTH seg-hor7b) 50)
+    (= (SEGMENT-LENGTH seg-hor8a) 50)
+    (= (SEGMENT-LENGTH seg-hor8b) 50)
+    (= (SEGMENT-LENGTH seg-hor9a) 50)
+    (= (SEGMENT-LENGTH seg-hor9b) 50)
+    (= (SEGMENT-LENGTH seg-left1) 20)
+    (= (SEGMENT-LENGTH seg-left10) 20)
+    (= (SEGMENT-LENGTH seg-left11) 20)
+    (= (SEGMENT-LENGTH seg-left12) 20)
+    (= (SEGMENT-LENGTH seg-left13) 20)
+    (= (SEGMENT-LENGTH seg-left14) 20)
+    (= (SEGMENT-LENGTH seg-left15) 20)
+    (= (SEGMENT-LENGTH seg-left16) 20)
+    (= (SEGMENT-LENGTH seg-left17) 20)
+    (= (SEGMENT-LENGTH seg-left18) 20)
+    (= (SEGMENT-LENGTH seg-left19) 20)
+    (= (SEGMENT-LENGTH seg-left2) 20)
+    (= (SEGMENT-LENGTH seg-left3) 20)
+    (= (SEGMENT-LENGTH seg-left4) 20)
+    (= (SEGMENT-LENGTH seg-left5) 20)
+    (= (SEGMENT-LENGTH seg-left6) 20)
+    (= (SEGMENT-LENGTH seg-left7) 20)
+    (= (SEGMENT-LENGTH seg-left8) 20)
+    (= (SEGMENT-LENGTH seg-left9) 20)
+    (= (SEGMENT-LENGTH seg-right1) 20)
+    (= (SEGMENT-LENGTH seg-right10) 20)
+    (= (SEGMENT-LENGTH seg-right11) 20)
+    (= (SEGMENT-LENGTH seg-right12) 20)
+    (= (SEGMENT-LENGTH seg-right13) 20)
+    (= (SEGMENT-LENGTH seg-right14) 20)
+    (= (SEGMENT-LENGTH seg-right15) 20)
+    (= (SEGMENT-LENGTH seg-right16) 20)
+    (= (SEGMENT-LENGTH seg-right17) 20)
+    (= (SEGMENT-LENGTH seg-right18) 20)
+    (= (SEGMENT-LENGTH seg-right19) 20)
+    (= (SEGMENT-LENGTH seg-right2) 20)
+    (= (SEGMENT-LENGTH seg-right3) 20)
+    (= (SEGMENT-LENGTH seg-right4) 20)
+    (= (SEGMENT-LENGTH seg-right5) 20)
+    (= (SEGMENT-LENGTH seg-right6) 20)
+    (= (SEGMENT-LENGTH seg-right7) 20)
+    (= (SEGMENT-LENGTH seg-right8) 20)
+    (= (SEGMENT-LENGTH seg-right9) 20)
+    (= (TRAIN-LENGTH train10) 41)
+    (= (TRAIN-LENGTH train12) 45)
+    (= (TRAIN-LENGTH train14) 12)
+    (= (TRAIN-LENGTH train15) 27)
+    (= (TRAIN-LENGTH train16) 26)
+    (= (TRAIN-LENGTH train17) 43)
+    (= (TRAIN-LENGTH train20) 49)
+    (= (TRAIN-LENGTH train3) 33)
+    (= (TRAIN-LENGTH train4) 23)
+    (= (TRAIN-LENGTH train6) 41)
+    (= (TRAIN-LENGTH train7) 29)
+    (= (TRAIN-LENGTH train9) 44)
+    (= (head-segment-position train10) 50)
+    (= (head-segment-position train12) 50)
+    (= (head-segment-position train14) 50)
+    (= (head-segment-position train15) 50)
+    (= (head-segment-position train16) 50)
+    (= (head-segment-position train17) 50)
+    (= (head-segment-position train20) 50)
+    (= (head-segment-position train3) 50)
+    (= (head-segment-position train4) 50)
+    (= (head-segment-position train6) 50)
+    (= (head-segment-position train7) 50)
+    (= (head-segment-position train9) 50)
+    (= (tail-segment-position train10) 9)
+    (= (tail-segment-position train12) 5)
+    (= (tail-segment-position train14) 38)
+    (= (tail-segment-position train15) 23)
+    (= (tail-segment-position train16) 24)
+    (= (tail-segment-position train17) 7)
+    (= (tail-segment-position train20) 1)
+    (= (tail-segment-position train3) 17)
+    (= (tail-segment-position train4) 27)
+    (= (tail-segment-position train6) 9)
+    (= (tail-segment-position train7) 21)
+    (= (tail-segment-position train9) 6)
+    (SWITCH-HAS-ENTRANCE sw-left1 seg-hor1b)
+    (SWITCH-HAS-ENTRANCE sw-left10 seg-hor10b)
+    (SWITCH-HAS-ENTRANCE sw-left10 seg-left9)
+    (SWITCH-HAS-ENTRANCE sw-left11 seg-hor11b)
+    (SWITCH-HAS-ENTRANCE sw-left11 seg-left10)
+    (SWITCH-HAS-ENTRANCE sw-left12 seg-hor12b)
+    (SWITCH-HAS-ENTRANCE sw-left12 seg-left11)
+    (SWITCH-HAS-ENTRANCE sw-left13 seg-hor13b)
+    (SWITCH-HAS-ENTRANCE sw-left13 seg-left12)
+    (SWITCH-HAS-ENTRANCE sw-left14 seg-hor14b)
+    (SWITCH-HAS-ENTRANCE sw-left14 seg-left13)
+    (SWITCH-HAS-ENTRANCE sw-left15 seg-hor15b)
+    (SWITCH-HAS-ENTRANCE sw-left15 seg-left14)
+    (SWITCH-HAS-ENTRANCE sw-left16 seg-hor16b)
+    (SWITCH-HAS-ENTRANCE sw-left16 seg-left15)
+    (SWITCH-HAS-ENTRANCE sw-left17 seg-hor17b)
+    (SWITCH-HAS-ENTRANCE sw-left17 seg-left16)
+    (SWITCH-HAS-ENTRANCE sw-left18 seg-hor18b)
+    (SWITCH-HAS-ENTRANCE sw-left18 seg-left17)
+    (SWITCH-HAS-ENTRANCE sw-left19 seg-hor19b)
+    (SWITCH-HAS-ENTRANCE sw-left19 seg-left18)
+    (SWITCH-HAS-ENTRANCE sw-left2 seg-hor2b)
+    (SWITCH-HAS-ENTRANCE sw-left2 seg-left1)
+    (SWITCH-HAS-ENTRANCE sw-left20 seg-hor20b)
+    (SWITCH-HAS-ENTRANCE sw-left20 seg-left19)
+    (SWITCH-HAS-ENTRANCE sw-left3 seg-hor3b)
+    (SWITCH-HAS-ENTRANCE sw-left3 seg-left2)
+    (SWITCH-HAS-ENTRANCE sw-left4 seg-hor4b)
+    (SWITCH-HAS-ENTRANCE sw-left4 seg-left3)
+    (SWITCH-HAS-ENTRANCE sw-left5 seg-hor5b)
+    (SWITCH-HAS-ENTRANCE sw-left5 seg-left4)
+    (SWITCH-HAS-ENTRANCE sw-left6 seg-hor6b)
+    (SWITCH-HAS-ENTRANCE sw-left6 seg-left5)
+    (SWITCH-HAS-ENTRANCE sw-left7 seg-hor7b)
+    (SWITCH-HAS-ENTRANCE sw-left7 seg-left6)
+    (SWITCH-HAS-ENTRANCE sw-left8 seg-hor8b)
+    (SWITCH-HAS-ENTRANCE sw-left8 seg-left7)
+    (SWITCH-HAS-ENTRANCE sw-left9 seg-hor9b)
+    (SWITCH-HAS-ENTRANCE sw-left9 seg-left8)
+    (SWITCH-HAS-ENTRANCE sw-right1 seg-right1)
+    (SWITCH-HAS-ENTRANCE sw-right10 seg-right10)
+    (SWITCH-HAS-ENTRANCE sw-right11 seg-right11)
+    (SWITCH-HAS-ENTRANCE sw-right12 seg-right12)
+    (SWITCH-HAS-ENTRANCE sw-right13 seg-right13)
+    (SWITCH-HAS-ENTRANCE sw-right14 seg-right14)
+    (SWITCH-HAS-ENTRANCE sw-right15 seg-right15)
+    (SWITCH-HAS-ENTRANCE sw-right16 seg-right16)
+    (SWITCH-HAS-ENTRANCE sw-right17 seg-right17)
+    (SWITCH-HAS-ENTRANCE sw-right18 seg-right18)
+    (SWITCH-HAS-ENTRANCE sw-right19 seg-right19)
+    (SWITCH-HAS-ENTRANCE sw-right2 seg-right2)
+    (SWITCH-HAS-ENTRANCE sw-right20 seg-hor-back)
+    (SWITCH-HAS-ENTRANCE sw-right3 seg-right3)
+    (SWITCH-HAS-ENTRANCE sw-right4 seg-right4)
+    (SWITCH-HAS-ENTRANCE sw-right5 seg-right5)
+    (SWITCH-HAS-ENTRANCE sw-right6 seg-right6)
+    (SWITCH-HAS-ENTRANCE sw-right7 seg-right7)
+    (SWITCH-HAS-ENTRANCE sw-right8 seg-right8)
+    (SWITCH-HAS-ENTRANCE sw-right9 seg-right9)
+    (SWITCH-HAS-ENTRANCE sw1112 seg-hor11a)
+    (SWITCH-HAS-ENTRANCE sw1112 seg-hor12a)
+    (SWITCH-HAS-ENTRANCE sw12 seg-hor1a)
+    (SWITCH-HAS-ENTRANCE sw12 seg-hor2a)
+    (SWITCH-HAS-ENTRANCE sw1314 seg-hor13a)
+    (SWITCH-HAS-ENTRANCE sw1314 seg-hor14a)
+    (SWITCH-HAS-ENTRANCE sw1516 seg-hor15a)
+    (SWITCH-HAS-ENTRANCE sw1516 seg-hor16a)
+    (SWITCH-HAS-ENTRANCE sw1718 seg-hor17a)
+    (SWITCH-HAS-ENTRANCE sw1718 seg-hor18a)
+    (SWITCH-HAS-ENTRANCE sw1920 seg-hor19a)
+    (SWITCH-HAS-ENTRANCE sw1920 seg-hor20a)
+    (SWITCH-HAS-ENTRANCE sw34 seg-hor3a)
+    (SWITCH-HAS-ENTRANCE sw34 seg-hor4a)
+    (SWITCH-HAS-ENTRANCE sw56 seg-hor5a)
+    (SWITCH-HAS-ENTRANCE sw56 seg-hor6a)
+    (SWITCH-HAS-ENTRANCE sw78 seg-hor7a)
+    (SWITCH-HAS-ENTRANCE sw78 seg-hor8a)
+    (SWITCH-HAS-ENTRANCE sw910 seg-hor10a)
+    (SWITCH-HAS-ENTRANCE sw910 seg-hor9a)
+    (SWITCH-HAS-EXIT sw-left1 seg-left1)
+    (SWITCH-HAS-EXIT sw-left10 seg-left10)
+    (SWITCH-HAS-EXIT sw-left11 seg-left11)
+    (SWITCH-HAS-EXIT sw-left12 seg-left12)
+    (SWITCH-HAS-EXIT sw-left13 seg-left13)
+    (SWITCH-HAS-EXIT sw-left14 seg-left14)
+    (SWITCH-HAS-EXIT sw-left15 seg-left15)
+    (SWITCH-HAS-EXIT sw-left16 seg-left16)
+    (SWITCH-HAS-EXIT sw-left17 seg-left17)
+    (SWITCH-HAS-EXIT sw-left18 seg-left18)
+    (SWITCH-HAS-EXIT sw-left19 seg-left19)
+    (SWITCH-HAS-EXIT sw-left2 seg-left2)
+    (SWITCH-HAS-EXIT sw-left20 seg-hor-back)
+    (SWITCH-HAS-EXIT sw-left3 seg-left3)
+    (SWITCH-HAS-EXIT sw-left4 seg-left4)
+    (SWITCH-HAS-EXIT sw-left5 seg-left5)
+    (SWITCH-HAS-EXIT sw-left6 seg-left6)
+    (SWITCH-HAS-EXIT sw-left7 seg-left7)
+    (SWITCH-HAS-EXIT sw-left8 seg-left8)
+    (SWITCH-HAS-EXIT sw-left9 seg-left9)
+    (SWITCH-HAS-EXIT sw-right1 seg-hor1a)
+    (SWITCH-HAS-EXIT sw-right10 seg-hor10a)
+    (SWITCH-HAS-EXIT sw-right10 seg-right9)
+    (SWITCH-HAS-EXIT sw-right11 seg-hor11a)
+    (SWITCH-HAS-EXIT sw-right11 seg-right10)
+    (SWITCH-HAS-EXIT sw-right12 seg-hor12a)
+    (SWITCH-HAS-EXIT sw-right12 seg-right11)
+    (SWITCH-HAS-EXIT sw-right13 seg-hor13a)
+    (SWITCH-HAS-EXIT sw-right13 seg-right12)
+    (SWITCH-HAS-EXIT sw-right14 seg-hor14a)
+    (SWITCH-HAS-EXIT sw-right14 seg-right13)
+    (SWITCH-HAS-EXIT sw-right15 seg-hor15a)
+    (SWITCH-HAS-EXIT sw-right15 seg-right14)
+    (SWITCH-HAS-EXIT sw-right16 seg-hor16a)
+    (SWITCH-HAS-EXIT sw-right16 seg-right15)
+    (SWITCH-HAS-EXIT sw-right17 seg-hor17a)
+    (SWITCH-HAS-EXIT sw-right17 seg-right16)
+    (SWITCH-HAS-EXIT sw-right18 seg-hor18a)
+    (SWITCH-HAS-EXIT sw-right18 seg-right17)
+    (SWITCH-HAS-EXIT sw-right19 seg-hor19a)
+    (SWITCH-HAS-EXIT sw-right19 seg-right18)
+    (SWITCH-HAS-EXIT sw-right2 seg-hor2a)
+    (SWITCH-HAS-EXIT sw-right2 seg-right1)
+    (SWITCH-HAS-EXIT sw-right20 seg-hor20a)
+    (SWITCH-HAS-EXIT sw-right20 seg-right19)
+    (SWITCH-HAS-EXIT sw-right3 seg-hor3a)
+    (SWITCH-HAS-EXIT sw-right3 seg-right2)
+    (SWITCH-HAS-EXIT sw-right4 seg-hor4a)
+    (SWITCH-HAS-EXIT sw-right4 seg-right3)
+    (SWITCH-HAS-EXIT sw-right5 seg-hor5a)
+    (SWITCH-HAS-EXIT sw-right5 seg-right4)
+    (SWITCH-HAS-EXIT sw-right6 seg-hor6a)
+    (SWITCH-HAS-EXIT sw-right6 seg-right5)
+    (SWITCH-HAS-EXIT sw-right7 seg-hor7a)
+    (SWITCH-HAS-EXIT sw-right7 seg-right6)
+    (SWITCH-HAS-EXIT sw-right8 seg-hor8a)
+    (SWITCH-HAS-EXIT sw-right8 seg-right7)
+    (SWITCH-HAS-EXIT sw-right9 seg-hor9a)
+    (SWITCH-HAS-EXIT sw-right9 seg-right8)
+    (SWITCH-HAS-EXIT sw1112 seg-hor11b)
+    (SWITCH-HAS-EXIT sw1112 seg-hor12b)
+    (SWITCH-HAS-EXIT sw12 seg-hor1b)
+    (SWITCH-HAS-EXIT sw12 seg-hor2b)
+    (SWITCH-HAS-EXIT sw1314 seg-hor13b)
+    (SWITCH-HAS-EXIT sw1314 seg-hor14b)
+    (SWITCH-HAS-EXIT sw1516 seg-hor15b)
+    (SWITCH-HAS-EXIT sw1516 seg-hor16b)
+    (SWITCH-HAS-EXIT sw1718 seg-hor17b)
+    (SWITCH-HAS-EXIT sw1718 seg-hor18b)
+    (SWITCH-HAS-EXIT sw1920 seg-hor19b)
+    (SWITCH-HAS-EXIT sw1920 seg-hor20b)
+    (SWITCH-HAS-EXIT sw34 seg-hor3b)
+    (SWITCH-HAS-EXIT sw34 seg-hor4b)
+    (SWITCH-HAS-EXIT sw56 seg-hor5b)
+    (SWITCH-HAS-EXIT sw56 seg-hor6b)
+    (SWITCH-HAS-EXIT sw78 seg-hor7b)
+    (SWITCH-HAS-EXIT sw78 seg-hor8b)
+    (SWITCH-HAS-EXIT sw910 seg-hor10b)
+    (SWITCH-HAS-EXIT sw910 seg-hor9b)
+    (first-train-in-head-segment train10)
+    (first-train-in-head-segment train12)
+    (first-train-in-head-segment train14)
+    (first-train-in-head-segment train15)
+    (first-train-in-head-segment train16)
+    (first-train-in-head-segment train17)
+    (first-train-in-head-segment train20)
+    (first-train-in-head-segment train3)
+    (first-train-in-head-segment train4)
+    (first-train-in-head-segment train6)
+    (first-train-in-head-segment train7)
+    (first-train-in-head-segment train9)
+    (head-segment train10 seg-hor10a)
+    (head-segment train12 seg-hor12a)
+    (head-segment train14 seg-hor14a)
+    (head-segment train15 seg-hor15a)
+    (head-segment train16 seg-hor16a)
+    (head-segment train17 seg-hor17a)
+    (head-segment train20 seg-hor20a)
+    (head-segment train3 seg-hor3a)
+    (head-segment train4 seg-hor4a)
+    (head-segment train6 seg-hor6a)
+    (head-segment train7 seg-hor7a)
+    (head-segment train9 seg-hor9a)
+    (idle train10)
+    (idle train12)
+    (idle train14)
+    (idle train15)
+    (idle train16)
+    (idle train17)
+    (idle train20)
+    (idle train3)
+    (idle train4)
+    (idle train6)
+    (idle train7)
+    (idle train9)
+    (last-train-in-tail-segment train10)
+    (last-train-in-tail-segment train12)
+    (last-train-in-tail-segment train14)
+    (last-train-in-tail-segment train15)
+    (last-train-in-tail-segment train16)
+    (last-train-in-tail-segment train17)
+    (last-train-in-tail-segment train20)
+    (last-train-in-tail-segment train3)
+    (last-train-in-tail-segment train4)
+    (last-train-in-tail-segment train6)
+    (last-train-in-tail-segment train7)
+    (last-train-in-tail-segment train9)
+    (segment-empty seg-hor-back)
+    (segment-empty seg-hor10b)
+    (segment-empty seg-hor11a)
+    (segment-empty seg-hor11b)
+    (segment-empty seg-hor12b)
+    (segment-empty seg-hor13a)
+    (segment-empty seg-hor13b)
+    (segment-empty seg-hor14b)
+    (segment-empty seg-hor15b)
+    (segment-empty seg-hor16b)
+    (segment-empty seg-hor17b)
+    (segment-empty seg-hor18a)
+    (segment-empty seg-hor18b)
+    (segment-empty seg-hor19a)
+    (segment-empty seg-hor19b)
+    (segment-empty seg-hor1a)
+    (segment-empty seg-hor1b)
+    (segment-empty seg-hor20b)
+    (segment-empty seg-hor2a)
+    (segment-empty seg-hor2b)
+    (segment-empty seg-hor3b)
+    (segment-empty seg-hor4b)
+    (segment-empty seg-hor5a)
+    (segment-empty seg-hor5b)
+    (segment-empty seg-hor6b)
+    (segment-empty seg-hor7b)
+    (segment-empty seg-hor8a)
+    (segment-empty seg-hor8b)
+    (segment-empty seg-hor9b)
+    (segment-empty seg-left1)
+    (segment-empty seg-left10)
+    (segment-empty seg-left11)
+    (segment-empty seg-left12)
+    (segment-empty seg-left13)
+    (segment-empty seg-left14)
+    (segment-empty seg-left15)
+    (segment-empty seg-left16)
+    (segment-empty seg-left17)
+    (segment-empty seg-left18)
+    (segment-empty seg-left19)
+    (segment-empty seg-left2)
+    (segment-empty seg-left3)
+    (segment-empty seg-left4)
+    (segment-empty seg-left5)
+    (segment-empty seg-left6)
+    (segment-empty seg-left7)
+    (segment-empty seg-left8)
+    (segment-empty seg-left9)
+    (segment-empty seg-right1)
+    (segment-empty seg-right10)
+    (segment-empty seg-right11)
+    (segment-empty seg-right12)
+    (segment-empty seg-right13)
+    (segment-empty seg-right14)
+    (segment-empty seg-right15)
+    (segment-empty seg-right16)
+    (segment-empty seg-right17)
+    (segment-empty seg-right18)
+    (segment-empty seg-right19)
+    (segment-empty seg-right2)
+    (segment-empty seg-right3)
+    (segment-empty seg-right4)
+    (segment-empty seg-right5)
+    (segment-empty seg-right6)
+    (segment-empty seg-right7)
+    (segment-empty seg-right8)
+    (segment-empty seg-right9)
+    (switch-available sw-left1)
+    (switch-available sw-left10)
+    (switch-available sw-left11)
+    (switch-available sw-left12)
+    (switch-available sw-left13)
+    (switch-available sw-left14)
+    (switch-available sw-left15)
+    (switch-available sw-left16)
+    (switch-available sw-left17)
+    (switch-available sw-left18)
+    (switch-available sw-left19)
+    (switch-available sw-left2)
+    (switch-available sw-left20)
+    (switch-available sw-left3)
+    (switch-available sw-left4)
+    (switch-available sw-left5)
+    (switch-available sw-left6)
+    (switch-available sw-left7)
+    (switch-available sw-left8)
+    (switch-available sw-left9)
+    (switch-available sw-right1)
+    (switch-available sw-right10)
+    (switch-available sw-right11)
+    (switch-available sw-right12)
+    (switch-available sw-right13)
+    (switch-available sw-right14)
+    (switch-available sw-right15)
+    (switch-available sw-right16)
+    (switch-available sw-right17)
+    (switch-available sw-right18)
+    (switch-available sw-right19)
+    (switch-available sw-right2)
+    (switch-available sw-right20)
+    (switch-available sw-right3)
+    (switch-available sw-right4)
+    (switch-available sw-right5)
+    (switch-available sw-right6)
+    (switch-available sw-right7)
+    (switch-available sw-right8)
+    (switch-available sw-right9)
+    (switch-available sw1112)
+    (switch-available sw12)
+    (switch-available sw1314)
+    (switch-available sw1516)
+    (switch-available sw1718)
+    (switch-available sw1920)
+    (switch-available sw34)
+    (switch-available sw56)
+    (switch-available sw78)
+    (switch-available sw910)
+    (switch-entrance sw-left1 seg-hor1b)
+    (switch-entrance sw-left10 seg-left9)
+    (switch-entrance sw-left11 seg-left10)
+    (switch-entrance sw-left12 seg-left11)
+    (switch-entrance sw-left13 seg-left12)
+    (switch-entrance sw-left14 seg-left13)
+    (switch-entrance sw-left15 seg-left14)
+    (switch-entrance sw-left16 seg-left15)
+    (switch-entrance sw-left17 seg-left16)
+    (switch-entrance sw-left18 seg-left17)
+    (switch-entrance sw-left19 seg-left18)
+    (switch-entrance sw-left2 seg-left1)
+    (switch-entrance sw-left20 seg-left19)
+    (switch-entrance sw-left3 seg-left2)
+    (switch-entrance sw-left4 seg-left3)
+    (switch-entrance sw-left5 seg-left4)
+    (switch-entrance sw-left6 seg-left5)
+    (switch-entrance sw-left7 seg-left6)
+    (switch-entrance sw-left8 seg-left7)
+    (switch-entrance sw-left9 seg-left8)
+    (switch-entrance sw-right1 seg-right1)
+    (switch-entrance sw-right10 seg-right10)
+    (switch-entrance sw-right11 seg-right11)
+    (switch-entrance sw-right12 seg-right12)
+    (switch-entrance sw-right13 seg-right13)
+    (switch-entrance sw-right14 seg-right14)
+    (switch-entrance sw-right15 seg-right15)
+    (switch-entrance sw-right16 seg-right16)
+    (switch-entrance sw-right17 seg-right17)
+    (switch-entrance sw-right18 seg-right18)
+    (switch-entrance sw-right19 seg-right19)
+    (switch-entrance sw-right2 seg-right2)
+    (switch-entrance sw-right20 seg-hor-back)
+    (switch-entrance sw-right3 seg-right3)
+    (switch-entrance sw-right4 seg-right4)
+    (switch-entrance sw-right5 seg-right5)
+    (switch-entrance sw-right6 seg-right6)
+    (switch-entrance sw-right7 seg-right7)
+    (switch-entrance sw-right8 seg-right8)
+    (switch-entrance sw-right9 seg-right9)
+    (switch-entrance sw1112 seg-hor11a)
+    (switch-entrance sw12 seg-hor1a)
+    (switch-entrance sw1314 seg-hor13a)
+    (switch-entrance sw1516 seg-hor15a)
+    (switch-entrance sw1718 seg-hor17a)
+    (switch-entrance sw1920 seg-hor19a)
+    (switch-entrance sw34 seg-hor3a)
+    (switch-entrance sw56 seg-hor5a)
+    (switch-entrance sw78 seg-hor7a)
+    (switch-entrance sw910 seg-hor9a)
+    (switch-exit sw-left1 seg-left1)
+    (switch-exit sw-left10 seg-left10)
+    (switch-exit sw-left11 seg-left11)
+    (switch-exit sw-left12 seg-left12)
+    (switch-exit sw-left13 seg-left13)
+    (switch-exit sw-left14 seg-left14)
+    (switch-exit sw-left15 seg-left15)
+    (switch-exit sw-left16 seg-left16)
+    (switch-exit sw-left17 seg-left17)
+    (switch-exit sw-left18 seg-left18)
+    (switch-exit sw-left19 seg-left19)
+    (switch-exit sw-left2 seg-left2)
+    (switch-exit sw-left20 seg-hor-back)
+    (switch-exit sw-left3 seg-left3)
+    (switch-exit sw-left4 seg-left4)
+    (switch-exit sw-left5 seg-left5)
+    (switch-exit sw-left6 seg-left6)
+    (switch-exit sw-left7 seg-left7)
+    (switch-exit sw-left8 seg-left8)
+    (switch-exit sw-left9 seg-left9)
+    (switch-exit sw-right1 seg-hor1a)
+    (switch-exit sw-right10 seg-right9)
+    (switch-exit sw-right11 seg-right10)
+    (switch-exit sw-right12 seg-right11)
+    (switch-exit sw-right13 seg-right12)
+    (switch-exit sw-right14 seg-right13)
+    (switch-exit sw-right15 seg-right14)
+    (switch-exit sw-right16 seg-right15)
+    (switch-exit sw-right17 seg-right16)
+    (switch-exit sw-right18 seg-right17)
+    (switch-exit sw-right19 seg-right18)
+    (switch-exit sw-right2 seg-right1)
+    (switch-exit sw-right20 seg-right19)
+    (switch-exit sw-right3 seg-right2)
+    (switch-exit sw-right4 seg-right3)
+    (switch-exit sw-right5 seg-right4)
+    (switch-exit sw-right6 seg-right5)
+    (switch-exit sw-right7 seg-right6)
+    (switch-exit sw-right8 seg-right7)
+    (switch-exit sw-right9 seg-right8)
+    (switch-exit sw1112 seg-hor11b)
+    (switch-exit sw12 seg-hor1b)
+    (switch-exit sw1314 seg-hor13b)
+    (switch-exit sw1516 seg-hor15b)
+    (switch-exit sw1718 seg-hor17b)
+    (switch-exit sw1920 seg-hor19b)
+    (switch-exit sw34 seg-hor3b)
+    (switch-exit sw56 seg-hor5b)
+    (switch-exit sw78 seg-hor7b)
+    (switch-exit sw910 seg-hor9b)
+    (tail-segment train10 seg-hor10a)
+    (tail-segment train12 seg-hor12a)
+    (tail-segment train14 seg-hor14a)
+    (tail-segment train15 seg-hor15a)
+    (tail-segment train16 seg-hor16a)
+    (tail-segment train17 seg-hor17a)
+    (tail-segment train20 seg-hor20a)
+    (tail-segment train3 seg-hor3a)
+    (tail-segment train4 seg-hor4a)
+    (tail-segment train6 seg-hor6a)
+    (tail-segment train7 seg-hor7a)
+    (tail-segment train9 seg-hor9a)
+  )
+  (:goal (and
+    (head-segment train10 seg-hor9b)
+    (head-segment train12 seg-hor14a)
+    (head-segment train14 seg-hor12b)
+    (head-segment train15 seg-hor16a)
+    (head-segment train16 seg-hor11a)
+    (head-segment train17 seg-hor13a)
+    (head-segment train20 seg-hor19b)
+    (head-segment train3 seg-hor4a)
+    (head-segment train4 seg-hor20a)
+    (head-segment train6 seg-hor5a)
+    (head-segment train7 seg-hor8a)
+    (head-segment train9 seg-hor10b)
+    (tail-segment train10 seg-hor9b)
+    (tail-segment train12 seg-hor14a)
+    (tail-segment train14 seg-hor12b)
+    (tail-segment train15 seg-hor16a)
+    (tail-segment train16 seg-hor11a)
+    (tail-segment train17 seg-hor13a)
+    (tail-segment train20 seg-hor19b)
+    (tail-segment train3 seg-hor4a)
+    (tail-segment train4 seg-hor20a)
+    (tail-segment train6 seg-hor5a)
+    (tail-segment train7 seg-hor8a)
+    (tail-segment train9 seg-hor10b)
+  ))
+  (:metric minimize (total-time))
+)

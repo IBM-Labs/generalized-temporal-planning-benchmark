@@ -1,0 +1,293 @@
+{
+ "domain": "parking",
+ "problems": {
+  "train-01": {
+   "split": "train",
+   "seed": 1,
+   "params": {
+    "k": 3,
+    "c": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 6.003
+   }
+  },
+  "train-02": {
+   "split": "train",
+   "seed": 2,
+   "params": {
+    "k": 3,
+    "c": 4
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 11.001
+   }
+  },
+  "train-03": {
+   "split": "train",
+   "seed": 3,
+   "params": {
+    "k": 4,
+    "c": 4
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 10.004
+   }
+  },
+  "train-04": {
+   "split": "train",
+   "seed": 4,
+   "params": {
+    "k": 4,
+    "c": 5
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 9.004
+   }
+  },
+  "train-05": {
+   "split": "train",
+   "seed": 5,
+   "params": {
+    "k": 4,
+    "c": 6
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 32.013000000000005
+   }
+  },
+  "train-06": {
+   "split": "train",
+   "seed": 6,
+   "params": {
+    "k": 5,
+    "c": 4
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 5.0008
+   }
+  },
+  "train-07": {
+   "split": "train",
+   "seed": 7,
+   "params": {
+    "k": 5,
+    "c": 7
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 14.0016
+   }
+  },
+  "train-08": {
+   "split": "train",
+   "seed": 8,
+   "params": {
+    "k": 5,
+    "c": 8
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 61.025
+   }
+  },
+  "train-09": {
+   "split": "train",
+   "seed": 9,
+   "params": {
+    "k": 6,
+    "c": 5
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 5.003
+   }
+  },
+  "train-10": {
+   "split": "train",
+   "seed": 10,
+   "params": {
+    "k": 6,
+    "c": 9
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 35.016
+   }
+  },
+  "improve-01": {
+   "split": "improve",
+   "seed": 101,
+   "params": {
+    "k": 6,
+    "c": 10
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 72.03
+   }
+  },
+  "improve-02": {
+   "split": "improve",
+   "seed": 102,
+   "params": {
+    "k": 7,
+    "c": 11
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 41.019
+   }
+  },
+  "improve-03": {
+   "split": "improve",
+   "seed": 103,
+   "params": {
+    "k": 7,
+    "c": 12
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 78.033
+   }
+  },
+  "improve-04": {
+   "split": "improve",
+   "seed": 104,
+   "params": {
+    "k": 8,
+    "c": 12
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 29.015
+   }
+  },
+  "improve-05": {
+   "split": "improve",
+   "seed": 105,
+   "params": {
+    "k": 8,
+    "c": 13
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 32.0032
+   }
+  },
+  "improve-06": {
+   "split": "improve",
+   "seed": 106,
+   "params": {
+    "k": 9,
+    "c": 14
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 37.018
+   }
+  },
+  "improve-07": {
+   "split": "improve",
+   "seed": 107,
+   "params": {
+    "k": 9,
+    "c": 15
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 33.013999999999996
+   }
+  },
+  "improve-08": {
+   "split": "improve",
+   "seed": 108,
+   "params": {
+    "k": 10,
+    "c": 14
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 19.009
+   }
+  },
+  "improve-09": {
+   "split": "improve",
+   "seed": 109,
+   "params": {
+    "k": 12,
+    "c": 8
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 5.003
+   }
+  },
+  "improve-10": {
+   "split": "improve",
+   "seed": 110,
+   "params": {
+    "k": 16,
+    "c": 10
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 7.004
+   }
+  },
+  "probe-1": {
+   "split": "probe",
+   "seed": 90000,
+   "params": {
+    "k": 13,
+    "c": 23
+   }
+  },
+  "probe-2": {
+   "split": "probe",
+   "seed": 90001,
+   "params": {
+    "k": 18,
+    "c": 33
+   }
+  },
+  "probe-3": {
+   "split": "probe",
+   "seed": 90002,
+   "params": {
+    "k": 26,
+    "c": 49
+   }
+  },
+  "probe-4": {
+   "split": "probe",
+   "seed": 90003,
+   "params": {
+    "k": 40,
+    "c": 77
+   }
+  },
+  "probe-5": {
+   "split": "probe",
+   "seed": 90004,
+   "params": {
+    "k": 60,
+    "c": 117
+   }
+  },
+  "probe-6": {
+   "split": "probe",
+   "seed": 90005,
+   "params": {
+    "k": 90,
+    "c": 177
+   }
+  }
+ }
+}

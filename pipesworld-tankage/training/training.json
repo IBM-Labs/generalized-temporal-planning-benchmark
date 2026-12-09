@@ -1,0 +1,397 @@
+{
+ "domain": "pipesworld-tankage",
+ "problems": {
+  "train-01": {
+   "split": "train",
+   "seed": 1,
+   "params": {
+    "areas": 3,
+    "pipes": 2,
+    "max_len": 1,
+    "batches": 6,
+    "goals": 2,
+    "tankage": 60
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 4.0009999999999994
+   }
+  },
+  "train-02": {
+   "split": "train",
+   "seed": 2,
+   "params": {
+    "areas": 3,
+    "pipes": 2,
+    "max_len": 1,
+    "batches": 6,
+    "goals": 3,
+    "tankage": 80
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 14.0014
+   }
+  },
+  "train-03": {
+   "split": "train",
+   "seed": 3,
+   "params": {
+    "areas": 3,
+    "pipes": 2,
+    "max_len": 1,
+    "batches": 7,
+    "goals": 2,
+    "tankage": 50
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 10.004
+   }
+  },
+  "train-04": {
+   "split": "train",
+   "seed": 4,
+   "params": {
+    "areas": 3,
+    "pipes": 2,
+    "max_len": 1,
+    "batches": 8,
+    "goals": 3,
+    "tankage": 80
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 6.002
+   }
+  },
+  "train-05": {
+   "split": "train",
+   "seed": 5,
+   "params": {
+    "areas": 3,
+    "pipes": 2,
+    "max_len": 2,
+    "batches": 7,
+    "goals": 2,
+    "tankage": 80
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 16.006999999999998
+   }
+  },
+  "train-06": {
+   "split": "train",
+   "seed": 6,
+   "params": {
+    "areas": 3,
+    "pipes": 2,
+    "max_len": 2,
+    "batches": 8,
+    "goals": 2,
+    "tankage": 60
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 10.004
+   }
+  },
+  "train-07": {
+   "split": "train",
+   "seed": 7,
+   "params": {
+    "areas": 3,
+    "pipes": 2,
+    "max_len": 2,
+    "batches": 8,
+    "goals": 3,
+    "tankage": 80
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 6.0006
+   }
+  },
+  "train-08": {
+   "split": "train",
+   "seed": 8,
+   "params": {
+    "areas": 3,
+    "pipes": 3,
+    "max_len": 1,
+    "batches": 7,
+    "goals": 2,
+    "tankage": 60
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 4.0004
+   }
+  },
+  "train-09": {
+   "split": "train",
+   "seed": 9,
+   "params": {
+    "areas": 3,
+    "pipes": 3,
+    "max_len": 1,
+    "batches": 8,
+    "goals": 3,
+    "tankage": 80
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 6.002
+   }
+  },
+  "train-10": {
+   "split": "train",
+   "seed": 10,
+   "params": {
+    "areas": 4,
+    "pipes": 3,
+    "max_len": 1,
+    "batches": 8,
+    "goals": 2,
+    "tankage": 80
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 8.003
+   }
+  },
+  "improve-01": {
+   "split": "improve",
+   "seed": 101,
+   "params": {
+    "areas": 3,
+    "pipes": 2,
+    "max_len": 1,
+    "batches": 10,
+    "goals": 4,
+    "tankage": 50
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 10.004
+   }
+  },
+  "improve-02": {
+   "split": "improve",
+   "seed": 102,
+   "params": {
+    "areas": 3,
+    "pipes": 2,
+    "max_len": 1,
+    "batches": 12,
+    "goals": 4,
+    "tankage": 80
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 12.005
+   }
+  },
+  "improve-03": {
+   "split": "improve",
+   "seed": 103,
+   "params": {
+    "areas": 3,
+    "pipes": 2,
+    "max_len": 2,
+    "batches": 10,
+    "goals": 3,
+    "tankage": 60
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 7.0016
+   }
+  },
+  "improve-04": {
+   "split": "improve",
+   "seed": 104,
+   "params": {
+    "areas": 3,
+    "pipes": 2,
+    "max_len": 2,
+    "batches": 12,
+    "goals": 4,
+    "tankage": 80
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 10.004
+   }
+  },
+  "improve-05": {
+   "split": "improve",
+   "seed": 105,
+   "params": {
+    "areas": 3,
+    "pipes": 3,
+    "max_len": 2,
+    "batches": 10,
+    "goals": 3,
+    "tankage": 80
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 7.005
+   }
+  },
+  "improve-06": {
+   "split": "improve",
+   "seed": 106,
+   "params": {
+    "areas": 4,
+    "pipes": 3,
+    "max_len": 1,
+    "batches": 10,
+    "goals": 3,
+    "tankage": 60
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 8.0008
+   }
+  },
+  "improve-07": {
+   "split": "improve",
+   "seed": 107,
+   "params": {
+    "areas": 4,
+    "pipes": 3,
+    "max_len": 2,
+    "batches": 12,
+    "goals": 3,
+    "tankage": 80
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 8.003
+   }
+  },
+  "improve-08": {
+   "split": "improve",
+   "seed": 108,
+   "params": {
+    "areas": 4,
+    "pipes": 4,
+    "max_len": 1,
+    "batches": 10,
+    "goals": 3,
+    "tankage": 80
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 14.0014
+   }
+  },
+  "improve-09": {
+   "split": "improve",
+   "seed": 109,
+   "params": {
+    "areas": 4,
+    "pipes": 3,
+    "max_len": 2,
+    "batches": 12,
+    "goals": 4,
+    "tankage": 50
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 11.004
+   }
+  },
+  "improve-10": {
+   "split": "improve",
+   "seed": 110,
+   "params": {
+    "areas": 4,
+    "pipes": 4,
+    "max_len": 2,
+    "batches": 12,
+    "goals": 4,
+    "tankage": 80
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 5.003
+   }
+  },
+  "probe-1": {
+   "split": "probe",
+   "seed": 90000,
+   "params": {
+    "areas": 6,
+    "pipes": 7,
+    "max_len": 4,
+    "batches": 30,
+    "goals": 8,
+    "tankage": 50
+   }
+  },
+  "probe-2": {
+   "split": "probe",
+   "seed": 90001,
+   "params": {
+    "areas": 7,
+    "pipes": 8,
+    "max_len": 4,
+    "batches": 40,
+    "goals": 10,
+    "tankage": 40
+   }
+  },
+  "probe-3": {
+   "split": "probe",
+   "seed": 90002,
+   "params": {
+    "areas": 8,
+    "pipes": 10,
+    "max_len": 4,
+    "batches": 52,
+    "goals": 12,
+    "tankage": 40
+   }
+  },
+  "probe-4": {
+   "split": "probe",
+   "seed": 90003,
+   "params": {
+    "areas": 10,
+    "pipes": 12,
+    "max_len": 4,
+    "batches": 68,
+    "goals": 15,
+    "tankage": 30
+   }
+  },
+  "probe-5": {
+   "split": "probe",
+   "seed": 90004,
+   "params": {
+    "areas": 12,
+    "pipes": 15,
+    "max_len": 4,
+    "batches": 86,
+    "goals": 18,
+    "tankage": 30
+   }
+  },
+  "probe-6": {
+   "split": "probe",
+   "seed": 90005,
+   "params": {
+    "areas": 14,
+    "pipes": 18,
+    "max_len": 4,
+    "batches": 110,
+    "goals": 22,
+    "tankage": 30
+   }
+  }
+ }
+}

@@ -1,0 +1,1306 @@
+{
+ "domain": "elevators-numeric",
+ "part": "Numeric",
+ "problems": {
+  "level-01-s01": {
+   "level": 1,
+   "seed": 1000,
+   "params": {
+    "P": 5,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-01-s02": {
+   "level": 1,
+   "seed": 1001,
+   "params": {
+    "P": 5,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-01-s03": {
+   "level": 1,
+   "seed": 1002,
+   "params": {
+    "P": 5,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-01-s04": {
+   "level": 1,
+   "seed": 1003,
+   "params": {
+    "P": 5,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-01-s05": {
+   "level": 1,
+   "seed": 1004,
+   "params": {
+    "P": 5,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-01-s06": {
+   "level": 1,
+   "seed": 1005,
+   "params": {
+    "P": 5,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-01-s07": {
+   "level": 1,
+   "seed": 1006,
+   "params": {
+    "P": 5,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-01-s08": {
+   "level": 1,
+   "seed": 1007,
+   "params": {
+    "P": 5,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-01-s09": {
+   "level": 1,
+   "seed": 1008,
+   "params": {
+    "P": 5,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-01-s10": {
+   "level": 1,
+   "seed": 1009,
+   "params": {
+    "P": 5,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-02-s01": {
+   "level": 2,
+   "seed": 2000,
+   "params": {
+    "P": 12,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-02-s02": {
+   "level": 2,
+   "seed": 2001,
+   "params": {
+    "P": 12,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-02-s03": {
+   "level": 2,
+   "seed": 2002,
+   "params": {
+    "P": 12,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-02-s04": {
+   "level": 2,
+   "seed": 2003,
+   "params": {
+    "P": 12,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-02-s05": {
+   "level": 2,
+   "seed": 2004,
+   "params": {
+    "P": 12,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-02-s06": {
+   "level": 2,
+   "seed": 2005,
+   "params": {
+    "P": 12,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-02-s07": {
+   "level": 2,
+   "seed": 2006,
+   "params": {
+    "P": 12,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-02-s08": {
+   "level": 2,
+   "seed": 2007,
+   "params": {
+    "P": 12,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-02-s09": {
+   "level": 2,
+   "seed": 2008,
+   "params": {
+    "P": 12,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-02-s10": {
+   "level": 2,
+   "seed": 2009,
+   "params": {
+    "P": 12,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   }
+  },
+  "level-03-s01": {
+   "level": 3,
+   "seed": 3000,
+   "params": {
+    "P": 20,
+    "F": 16,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 4,
+    "scap": 3
+   }
+  },
+  "level-03-s02": {
+   "level": 3,
+   "seed": 3001,
+   "params": {
+    "P": 20,
+    "F": 16,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 4,
+    "scap": 3
+   }
+  },
+  "level-03-s03": {
+   "level": 3,
+   "seed": 3002,
+   "params": {
+    "P": 20,
+    "F": 16,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 4,
+    "scap": 3
+   }
+  },
+  "level-03-s04": {
+   "level": 3,
+   "seed": 3003,
+   "params": {
+    "P": 20,
+    "F": 16,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 4,
+    "scap": 3
+   }
+  },
+  "level-03-s05": {
+   "level": 3,
+   "seed": 3004,
+   "params": {
+    "P": 20,
+    "F": 16,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 4,
+    "scap": 3
+   }
+  },
+  "level-03-s06": {
+   "level": 3,
+   "seed": 3005,
+   "params": {
+    "P": 20,
+    "F": 16,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 4,
+    "scap": 3
+   }
+  },
+  "level-03-s07": {
+   "level": 3,
+   "seed": 3006,
+   "params": {
+    "P": 20,
+    "F": 16,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 4,
+    "scap": 3
+   }
+  },
+  "level-03-s08": {
+   "level": 3,
+   "seed": 3007,
+   "params": {
+    "P": 20,
+    "F": 16,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 4,
+    "scap": 3
+   }
+  },
+  "level-03-s09": {
+   "level": 3,
+   "seed": 3008,
+   "params": {
+    "P": 20,
+    "F": 16,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 4,
+    "scap": 3
+   }
+  },
+  "level-03-s10": {
+   "level": 3,
+   "seed": 3009,
+   "params": {
+    "P": 20,
+    "F": 16,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 4,
+    "scap": 3
+   }
+  },
+  "level-04-s01": {
+   "level": 4,
+   "seed": 4000,
+   "params": {
+    "P": 30,
+    "F": 24,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-04-s02": {
+   "level": 4,
+   "seed": 4001,
+   "params": {
+    "P": 30,
+    "F": 24,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-04-s03": {
+   "level": 4,
+   "seed": 4002,
+   "params": {
+    "P": 30,
+    "F": 24,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-04-s04": {
+   "level": 4,
+   "seed": 4003,
+   "params": {
+    "P": 30,
+    "F": 24,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-04-s05": {
+   "level": 4,
+   "seed": 4004,
+   "params": {
+    "P": 30,
+    "F": 24,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-04-s06": {
+   "level": 4,
+   "seed": 4005,
+   "params": {
+    "P": 30,
+    "F": 24,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-04-s07": {
+   "level": 4,
+   "seed": 4006,
+   "params": {
+    "P": 30,
+    "F": 24,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-04-s08": {
+   "level": 4,
+   "seed": 4007,
+   "params": {
+    "P": 30,
+    "F": 24,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-04-s09": {
+   "level": 4,
+   "seed": 4008,
+   "params": {
+    "P": 30,
+    "F": 24,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-04-s10": {
+   "level": 4,
+   "seed": 4009,
+   "params": {
+    "P": 30,
+    "F": 24,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-05-s01": {
+   "level": 5,
+   "seed": 5000,
+   "params": {
+    "P": 45,
+    "F": 32,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-05-s02": {
+   "level": 5,
+   "seed": 5001,
+   "params": {
+    "P": 45,
+    "F": 32,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-05-s03": {
+   "level": 5,
+   "seed": 5002,
+   "params": {
+    "P": 45,
+    "F": 32,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-05-s04": {
+   "level": 5,
+   "seed": 5003,
+   "params": {
+    "P": 45,
+    "F": 32,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-05-s05": {
+   "level": 5,
+   "seed": 5004,
+   "params": {
+    "P": 45,
+    "F": 32,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-05-s06": {
+   "level": 5,
+   "seed": 5005,
+   "params": {
+    "P": 45,
+    "F": 32,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-05-s07": {
+   "level": 5,
+   "seed": 5006,
+   "params": {
+    "P": 45,
+    "F": 32,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-05-s08": {
+   "level": 5,
+   "seed": 5007,
+   "params": {
+    "P": 45,
+    "F": 32,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-05-s09": {
+   "level": 5,
+   "seed": 5008,
+   "params": {
+    "P": 45,
+    "F": 32,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-05-s10": {
+   "level": 5,
+   "seed": 5009,
+   "params": {
+    "P": 45,
+    "F": 32,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-06-s01": {
+   "level": 6,
+   "seed": 6000,
+   "params": {
+    "P": 60,
+    "F": 40,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-06-s02": {
+   "level": 6,
+   "seed": 6001,
+   "params": {
+    "P": 60,
+    "F": 40,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-06-s03": {
+   "level": 6,
+   "seed": 6002,
+   "params": {
+    "P": 60,
+    "F": 40,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-06-s04": {
+   "level": 6,
+   "seed": 6003,
+   "params": {
+    "P": 60,
+    "F": 40,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-06-s05": {
+   "level": 6,
+   "seed": 6004,
+   "params": {
+    "P": 60,
+    "F": 40,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-06-s06": {
+   "level": 6,
+   "seed": 6005,
+   "params": {
+    "P": 60,
+    "F": 40,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-06-s07": {
+   "level": 6,
+   "seed": 6006,
+   "params": {
+    "P": 60,
+    "F": 40,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-06-s08": {
+   "level": 6,
+   "seed": 6007,
+   "params": {
+    "P": 60,
+    "F": 40,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-06-s09": {
+   "level": 6,
+   "seed": 6008,
+   "params": {
+    "P": 60,
+    "F": 40,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-06-s10": {
+   "level": 6,
+   "seed": 6009,
+   "params": {
+    "P": 60,
+    "F": 40,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-07-s01": {
+   "level": 7,
+   "seed": 7000,
+   "params": {
+    "P": 80,
+    "F": 48,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-07-s02": {
+   "level": 7,
+   "seed": 7001,
+   "params": {
+    "P": 80,
+    "F": 48,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-07-s03": {
+   "level": 7,
+   "seed": 7002,
+   "params": {
+    "P": 80,
+    "F": 48,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-07-s04": {
+   "level": 7,
+   "seed": 7003,
+   "params": {
+    "P": 80,
+    "F": 48,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-07-s05": {
+   "level": 7,
+   "seed": 7004,
+   "params": {
+    "P": 80,
+    "F": 48,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-07-s06": {
+   "level": 7,
+   "seed": 7005,
+   "params": {
+    "P": 80,
+    "F": 48,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-07-s07": {
+   "level": 7,
+   "seed": 7006,
+   "params": {
+    "P": 80,
+    "F": 48,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-07-s08": {
+   "level": 7,
+   "seed": 7007,
+   "params": {
+    "P": 80,
+    "F": 48,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-07-s09": {
+   "level": 7,
+   "seed": 7008,
+   "params": {
+    "P": 80,
+    "F": 48,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-07-s10": {
+   "level": 7,
+   "seed": 7009,
+   "params": {
+    "P": 80,
+    "F": 48,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "level-08-s01": {
+   "level": 8,
+   "seed": 8000,
+   "params": {
+    "P": 100,
+    "F": 56,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-08-s02": {
+   "level": 8,
+   "seed": 8001,
+   "params": {
+    "P": 100,
+    "F": 56,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-08-s03": {
+   "level": 8,
+   "seed": 8002,
+   "params": {
+    "P": 100,
+    "F": 56,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-08-s04": {
+   "level": 8,
+   "seed": 8003,
+   "params": {
+    "P": 100,
+    "F": 56,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-08-s05": {
+   "level": 8,
+   "seed": 8004,
+   "params": {
+    "P": 100,
+    "F": 56,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-08-s06": {
+   "level": 8,
+   "seed": 8005,
+   "params": {
+    "P": 100,
+    "F": 56,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-08-s07": {
+   "level": 8,
+   "seed": 8006,
+   "params": {
+    "P": 100,
+    "F": 56,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-08-s08": {
+   "level": 8,
+   "seed": 8007,
+   "params": {
+    "P": 100,
+    "F": 56,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-08-s09": {
+   "level": 8,
+   "seed": 8008,
+   "params": {
+    "P": 100,
+    "F": 56,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-08-s10": {
+   "level": 8,
+   "seed": 8009,
+   "params": {
+    "P": 100,
+    "F": 56,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-09-s01": {
+   "level": 9,
+   "seed": 9000,
+   "params": {
+    "P": 125,
+    "F": 64,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-09-s02": {
+   "level": 9,
+   "seed": 9001,
+   "params": {
+    "P": 125,
+    "F": 64,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-09-s03": {
+   "level": 9,
+   "seed": 9002,
+   "params": {
+    "P": 125,
+    "F": 64,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-09-s04": {
+   "level": 9,
+   "seed": 9003,
+   "params": {
+    "P": 125,
+    "F": 64,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-09-s05": {
+   "level": 9,
+   "seed": 9004,
+   "params": {
+    "P": 125,
+    "F": 64,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-09-s06": {
+   "level": 9,
+   "seed": 9005,
+   "params": {
+    "P": 125,
+    "F": 64,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-09-s07": {
+   "level": 9,
+   "seed": 9006,
+   "params": {
+    "P": 125,
+    "F": 64,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-09-s08": {
+   "level": 9,
+   "seed": 9007,
+   "params": {
+    "P": 125,
+    "F": 64,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-09-s09": {
+   "level": 9,
+   "seed": 9008,
+   "params": {
+    "P": 125,
+    "F": 64,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-09-s10": {
+   "level": 9,
+   "seed": 9009,
+   "params": {
+    "P": 125,
+    "F": 64,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-10-s01": {
+   "level": 10,
+   "seed": 10000,
+   "params": {
+    "P": 150,
+    "F": 80,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-10-s02": {
+   "level": 10,
+   "seed": 10001,
+   "params": {
+    "P": 150,
+    "F": 80,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-10-s03": {
+   "level": 10,
+   "seed": 10002,
+   "params": {
+    "P": 150,
+    "F": 80,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-10-s04": {
+   "level": 10,
+   "seed": 10003,
+   "params": {
+    "P": 150,
+    "F": 80,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-10-s05": {
+   "level": 10,
+   "seed": 10004,
+   "params": {
+    "P": 150,
+    "F": 80,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-10-s06": {
+   "level": 10,
+   "seed": 10005,
+   "params": {
+    "P": 150,
+    "F": 80,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-10-s07": {
+   "level": 10,
+   "seed": 10006,
+   "params": {
+    "P": 150,
+    "F": 80,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-10-s08": {
+   "level": 10,
+   "seed": 10007,
+   "params": {
+    "P": 150,
+    "F": 80,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-10-s09": {
+   "level": 10,
+   "seed": 10008,
+   "params": {
+    "P": 150,
+    "F": 80,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  },
+  "level-10-s10": {
+   "level": 10,
+   "seed": 10009,
+   "params": {
+    "P": 150,
+    "F": 80,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 8,
+    "scap": 5
+   }
+  }
+ }
+}

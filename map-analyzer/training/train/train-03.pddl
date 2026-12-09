@@ -1,0 +1,53 @@
+(define (problem train-03)
+(:domain mapanalyzer)
+(:objects
+junction0-0 junction0-1
+junction1-0 junction1-1 - junction
+car0 car1 - car
+garage0 garage1 - garage
+road0 road1 road2 road3 - road
+)
+(:init
+	(= (build-time) 5)
+	(= (remove-time) 3)
+	(= (arrived-time) 1)
+	(= (start-time) 1)
+	(= (speed car0) 6)
+	(= (speed car1) 15)
+(available road0)
+(available road1)
+(available road2)
+(available road3)
+(connected junction0-0 junction0-1)
+(connected junction0-1 junction0-0)
+(= (distance junction0-0 junction0-1) 31)
+(= (distance junction0-1 junction0-0) 31)
+(connected junction1-0 junction1-1)
+(connected junction1-1 junction1-0)
+(= (distance junction1-0 junction1-1) 76)
+(= (distance junction1-1 junction1-0) 76)
+(connected junction0-0 junction1-0)
+(connected junction1-0 junction0-0)
+(= (distance junction0-0 junction1-0) 70)
+(= (distance junction1-0 junction0-0) 70)
+(connected junction0-1 junction1-1)
+(connected junction1-1 junction0-1)
+(= (distance junction0-1 junction1-1) 17)
+(= (distance junction1-1 junction0-1) 17)
+(clear junction0-0)
+(clear junction0-1)
+(clear junction1-0)
+(clear junction1-1)
+(at_garage garage0 junction0-1)
+(at_garage garage1 junction0-0)
+(starting car0 garage0)
+(starting car1 garage1)
+)
+(:goal
+(and
+(arrived car0 junction1-1)
+(arrived car1 junction1-0)
+)
+)
+(:metric minimize (total-time))
+)
