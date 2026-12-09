@@ -1,0 +1,345 @@
+{
+ "domain": "driverlog",
+ "problems": {
+  "train-01": {
+   "split": "train",
+   "seed": 1,
+   "params": {
+    "j": 3,
+    "d": 1,
+    "p": 2,
+    "t": 1
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 138.005
+   }
+  },
+  "train-02": {
+   "split": "train",
+   "seed": 2,
+   "params": {
+    "j": 3,
+    "d": 2,
+    "p": 2,
+    "t": 1
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 118.002
+   }
+  },
+  "train-03": {
+   "split": "train",
+   "seed": 1003,
+   "params": {
+    "j": 3,
+    "d": 2,
+    "p": 3,
+    "t": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 94.002
+   }
+  },
+  "train-04": {
+   "split": "train",
+   "seed": 4,
+   "params": {
+    "j": 4,
+    "d": 1,
+    "p": 3,
+    "t": 1
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 251.004
+   }
+  },
+  "train-05": {
+   "split": "train",
+   "seed": 5,
+   "params": {
+    "j": 4,
+    "d": 2,
+    "p": 3,
+    "t": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 89.004
+   }
+  },
+  "train-06": {
+   "split": "train",
+   "seed": 6,
+   "params": {
+    "j": 4,
+    "d": 2,
+    "p": 4,
+    "t": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 61.002
+   }
+  },
+  "train-07": {
+   "split": "train",
+   "seed": 7,
+   "params": {
+    "j": 4,
+    "d": 3,
+    "p": 4,
+    "t": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 109.007
+   }
+  },
+  "train-08": {
+   "split": "train",
+   "seed": 8,
+   "params": {
+    "j": 5,
+    "d": 2,
+    "p": 4,
+    "t": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 52.001
+   }
+  },
+  "train-09": {
+   "split": "train",
+   "seed": 9,
+   "params": {
+    "j": 5,
+    "d": 2,
+    "p": 5,
+    "t": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 183.007
+   }
+  },
+  "train-10": {
+   "split": "train",
+   "seed": 10,
+   "params": {
+    "j": 5,
+    "d": 3,
+    "p": 5,
+    "t": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 203.008
+   }
+  },
+  "improve-01": {
+   "split": "improve",
+   "seed": 101,
+   "params": {
+    "j": 6,
+    "d": 3,
+    "p": 6,
+    "t": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 151.006
+   }
+  },
+  "improve-02": {
+   "split": "improve",
+   "seed": 102,
+   "params": {
+    "j": 6,
+    "d": 3,
+    "p": 7,
+    "t": 3
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 228.0032
+   }
+  },
+  "improve-03": {
+   "split": "improve",
+   "seed": 103,
+   "params": {
+    "j": 7,
+    "d": 3,
+    "p": 7,
+    "t": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 136.007
+   }
+  },
+  "improve-04": {
+   "split": "improve",
+   "seed": 104,
+   "params": {
+    "j": 7,
+    "d": 4,
+    "p": 7,
+    "t": 3
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 1131.0292
+   }
+  },
+  "improve-05": {
+   "split": "improve",
+   "seed": 105,
+   "params": {
+    "j": 7,
+    "d": 3,
+    "p": 8,
+    "t": 4
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 659.0118
+   }
+  },
+  "improve-06": {
+   "split": "improve",
+   "seed": 106,
+   "params": {
+    "j": 8,
+    "d": 4,
+    "p": 8,
+    "t": 3
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 914.0125
+   }
+  },
+  "improve-07": {
+   "split": "improve",
+   "seed": 107,
+   "params": {
+    "j": 8,
+    "d": 4,
+    "p": 9,
+    "t": 4
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 95.008
+   }
+  },
+  "improve-08": {
+   "split": "improve",
+   "seed": 108,
+   "params": {
+    "j": 8,
+    "d": 3,
+    "p": 10,
+    "t": 4
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 970.0149
+   }
+  },
+  "improve-09": {
+   "split": "improve",
+   "seed": 109,
+   "params": {
+    "j": 9,
+    "d": 4,
+    "p": 10,
+    "t": 4
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 662.0116
+   }
+  },
+  "improve-10": {
+   "split": "improve",
+   "seed": 110,
+   "params": {
+    "j": 10,
+    "d": 4,
+    "p": 10,
+    "t": 4
+   },
+   "reference": {
+    "planner": "lpg-td",
+    "makespan": 905.012
+   }
+  },
+  "probe-1": {
+   "split": "probe",
+   "seed": 90000,
+   "params": {
+    "j": 40,
+    "d": 10,
+    "p": 40,
+    "t": 10
+   }
+  },
+  "probe-2": {
+   "split": "probe",
+   "seed": 90001,
+   "params": {
+    "j": 60,
+    "d": 15,
+    "p": 70,
+    "t": 15
+   }
+  },
+  "probe-3": {
+   "split": "probe",
+   "seed": 90002,
+   "params": {
+    "j": 90,
+    "d": 25,
+    "p": 110,
+    "t": 20
+   }
+  },
+  "probe-4": {
+   "split": "probe",
+   "seed": 90003,
+   "params": {
+    "j": 130,
+    "d": 35,
+    "p": 170,
+    "t": 30
+   }
+  },
+  "probe-5": {
+   "split": "probe",
+   "seed": 90004,
+   "params": {
+    "j": 180,
+    "d": 50,
+    "p": 250,
+    "t": 45
+   }
+  },
+  "probe-6": {
+   "split": "probe",
+   "seed": 90005,
+   "params": {
+    "j": 250,
+    "d": 80,
+    "p": 400,
+    "t": 70
+   }
+  }
+ }
+}

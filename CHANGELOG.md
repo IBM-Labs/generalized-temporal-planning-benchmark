@@ -4,10 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
-## [0.0.1] - 2019-02-15
-
 ### Added
-- Added a changelog
+- 30 temporal planning domains, each with a generator, 100 test instances in 10 size levels, and training,
+  improvement and probe instances with reference makespans.
 
-[unreleased]: https://github.com/ibm/repo-template/compare/v0.0.1...HEAD
-[0.0.1]: https://github.com/ibm/repo-template/releases/tag/v0.0.1
+[unreleased]: https://github.com/IBM-Labs/generalized-temporal-planning-benchmark/commits/main

@@ -1,0 +1,108 @@
+(define (problem train-06)
+(:domain satellite)
+(:objects
+	satellite0 - satellite
+	instrument0 - instrument
+	satellite1 - satellite
+	instrument1 - instrument
+	instrument2 - instrument
+	infrared0 - mode
+	thermograph2 - mode
+	thermograph1 - mode
+	GroundStation2 - direction
+	GroundStation1 - direction
+	Star0 - direction
+	Phenomenon3 - direction
+	Planet4 - direction
+	Planet5 - direction
+	Phenomenon6 - direction
+	Planet7 - direction
+)
+(:init
+	(supports instrument0 thermograph1)
+	(supports instrument0 thermograph2)
+	(calibration_target instrument0 GroundStation1)
+	(= (calibration_time instrument0 GroundStation1) 27.5)
+	(on_board instrument0 satellite0)
+	(power_avail satellite0)
+	(pointing satellite0 Planet4)
+	(supports instrument1 infrared0)
+	(supports instrument1 thermograph1)
+	(supports instrument1 thermograph2)
+	(calibration_target instrument1 GroundStation1)
+	(= (calibration_time instrument1 GroundStation1) 55.4)
+	(supports instrument2 infrared0)
+	(calibration_target instrument2 Star0)
+	(= (calibration_time instrument2 Star0) 67.3)
+	(on_board instrument1 satellite1)
+	(on_board instrument2 satellite1)
+	(power_avail satellite1)
+	(pointing satellite1 Planet4)
+	(= (slew_time GroundStation2 Star0) 6.249)
+	(= (slew_time Star0 GroundStation2) 6.249)
+	(= (slew_time GroundStation2 GroundStation1) 45.35)
+	(= (slew_time GroundStation1 GroundStation2) 45.35)
+	(= (slew_time GroundStation1 Star0) 72.05)
+	(= (slew_time Star0 GroundStation1) 72.05)
+	(= (slew_time Phenomenon3 Star0) 9.997)
+	(= (slew_time Star0 Phenomenon3) 9.997)
+	(= (slew_time Phenomenon3 GroundStation1) 19.4)
+	(= (slew_time GroundStation1 Phenomenon3) 19.4)
+	(= (slew_time Phenomenon3 GroundStation2) 50.49)
+	(= (slew_time GroundStation2 Phenomenon3) 50.49)
+	(= (slew_time Planet4 Star0) 0.8111)
+	(= (slew_time Star0 Planet4) 0.8111)
+	(= (slew_time Planet4 GroundStation1) 58.77)
+	(= (slew_time GroundStation1 Planet4) 58.77)
+	(= (slew_time Planet4 GroundStation2) 17.58)
+	(= (slew_time GroundStation2 Planet4) 17.58)
+	(= (slew_time Planet4 Phenomenon3) 49.98)
+	(= (slew_time Phenomenon3 Planet4) 49.98)
+	(= (slew_time Planet5 Star0) 43.12)
+	(= (slew_time Star0 Planet5) 43.12)
+	(= (slew_time Planet5 GroundStation1) 48.22)
+	(= (slew_time GroundStation1 Planet5) 48.22)
+	(= (slew_time Planet5 GroundStation2) 44.93)
+	(= (slew_time GroundStation2 Planet5) 44.93)
+	(= (slew_time Planet5 Phenomenon3) 48.38)
+	(= (slew_time Phenomenon3 Planet5) 48.38)
+	(= (slew_time Planet5 Planet4) 71.07)
+	(= (slew_time Planet4 Planet5) 71.07)
+	(= (slew_time Phenomenon6 Star0) 46.61)
+	(= (slew_time Star0 Phenomenon6) 46.61)
+	(= (slew_time Phenomenon6 GroundStation1) 17.13)
+	(= (slew_time GroundStation1 Phenomenon6) 17.13)
+	(= (slew_time Phenomenon6 GroundStation2) 27.09)
+	(= (slew_time GroundStation2 Phenomenon6) 27.09)
+	(= (slew_time Phenomenon6 Phenomenon3) 31.06)
+	(= (slew_time Phenomenon3 Phenomenon6) 31.06)
+	(= (slew_time Phenomenon6 Planet4) 30.43)
+	(= (slew_time Planet4 Phenomenon6) 30.43)
+	(= (slew_time Phenomenon6 Planet5) 87.46)
+	(= (slew_time Planet5 Phenomenon6) 87.46)
+	(= (slew_time Planet7 Star0) 1.725)
+	(= (slew_time Star0 Planet7) 1.725)
+	(= (slew_time Planet7 GroundStation1) 43.79)
+	(= (slew_time GroundStation1 Planet7) 43.79)
+	(= (slew_time Planet7 GroundStation2) 34.12)
+	(= (slew_time GroundStation2 Planet7) 34.12)
+	(= (slew_time Planet7 Phenomenon3) 55.46)
+	(= (slew_time Phenomenon3 Planet7) 55.46)
+	(= (slew_time Planet7 Planet4) 33.32)
+	(= (slew_time Planet4 Planet7) 33.32)
+	(= (slew_time Planet7 Planet5) 41.33)
+	(= (slew_time Planet5 Planet7) 41.33)
+	(= (slew_time Planet7 Phenomenon6) 83.47)
+	(= (slew_time Phenomenon6 Planet7) 83.47)
+)
+(:goal (and
+	(pointing satellite0 Planet7)
+	(have_image Phenomenon3 thermograph1)
+	(have_image Planet4 thermograph2)
+	(have_image Planet5 thermograph1)
+	(have_image Phenomenon6 infrared0)
+	(have_image Planet7 thermograph2)
+))
+(:metric minimize (total-time))
+
+)

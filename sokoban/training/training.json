@@ -1,0 +1,311 @@
+{
+ "domain": "sokoban",
+ "problems": {
+  "train-01": {
+   "split": "train",
+   "seed": 2001,
+   "params": {
+    "b": 2,
+    "p": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 91.09
+   }
+  },
+  "train-02": {
+   "split": "train",
+   "seed": 3002,
+   "params": {
+    "b": 2,
+    "p": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 18.017
+   }
+  },
+  "train-03": {
+   "split": "train",
+   "seed": 3,
+   "params": {
+    "b": 2,
+    "p": 3
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 215.12,
+    "plan": "witness/train-03.plan"
+   }
+  },
+  "train-04": {
+   "split": "train",
+   "seed": 4,
+   "params": {
+    "b": 2,
+    "p": 3
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 173.71,
+    "plan": "witness/train-04.plan"
+   }
+  },
+  "train-05": {
+   "split": "train",
+   "seed": 5,
+   "params": {
+    "b": 2,
+    "p": 2
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 205.02,
+    "plan": "witness/train-05.plan"
+   }
+  },
+  "train-06": {
+   "split": "train",
+   "seed": 6,
+   "params": {
+    "b": 3,
+    "p": 2
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 370.66,
+    "plan": "witness/train-06.plan"
+   }
+  },
+  "train-07": {
+   "split": "train",
+   "seed": 7,
+   "params": {
+    "b": 3,
+    "p": 2
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 268.65,
+    "plan": "witness/train-07.plan"
+   }
+  },
+  "train-08": {
+   "split": "train",
+   "seed": 8,
+   "params": {
+    "b": 3,
+    "p": 3
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 619.12,
+    "plan": "witness/train-08.plan"
+   }
+  },
+  "train-09": {
+   "split": "train",
+   "seed": 9,
+   "params": {
+    "b": 3,
+    "p": 3
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 507.01,
+    "plan": "witness/train-09.plan"
+   }
+  },
+  "train-10": {
+   "split": "train",
+   "seed": 10,
+   "params": {
+    "b": 3,
+    "p": 2
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 623.16,
+    "plan": "witness/train-10.plan"
+   }
+  },
+  "improve-01": {
+   "split": "improve",
+   "seed": 101,
+   "params": {
+    "b": 3,
+    "p": 2
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 519.13,
+    "plan": "witness/improve-01.plan"
+   }
+  },
+  "improve-02": {
+   "split": "improve",
+   "seed": 102,
+   "params": {
+    "b": 3,
+    "p": 3
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 644.37,
+    "plan": "witness/improve-02.plan"
+   }
+  },
+  "improve-03": {
+   "split": "improve",
+   "seed": 103,
+   "params": {
+    "b": 3,
+    "p": 4
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 620.13,
+    "plan": "witness/improve-03.plan"
+   }
+  },
+  "improve-04": {
+   "split": "improve",
+   "seed": 104,
+   "params": {
+    "b": 4,
+    "p": 2
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 250.47,
+    "plan": "witness/improve-04.plan"
+   }
+  },
+  "improve-05": {
+   "split": "improve",
+   "seed": 105,
+   "params": {
+    "b": 4,
+    "p": 3
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 508.02,
+    "plan": "witness/improve-05.plan"
+   }
+  },
+  "improve-06": {
+   "split": "improve",
+   "seed": 106,
+   "params": {
+    "b": 4,
+    "p": 4
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 691.84,
+    "plan": "witness/improve-06.plan"
+   }
+  },
+  "improve-07": {
+   "split": "improve",
+   "seed": 107,
+   "params": {
+    "b": 4,
+    "p": 3
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 471.66,
+    "plan": "witness/improve-07.plan"
+   }
+  },
+  "improve-08": {
+   "split": "improve",
+   "seed": 108,
+   "params": {
+    "b": 5,
+    "p": 2
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 708.0,
+    "plan": "witness/improve-08.plan"
+   }
+  },
+  "improve-09": {
+   "split": "improve",
+   "seed": 109,
+   "params": {
+    "b": 5,
+    "p": 3
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 837.28,
+    "plan": "witness/improve-09.plan"
+   }
+  },
+  "improve-10": {
+   "split": "improve",
+   "seed": 110,
+   "params": {
+    "b": 5,
+    "p": 4
+   },
+   "reference": {
+    "planner": "witness",
+    "makespan": 664.57,
+    "plan": "witness/improve-10.plan"
+   }
+  },
+  "probe-1": {
+   "split": "probe",
+   "seed": 90000,
+   "params": {
+    "b": 12,
+    "p": 5
+   }
+  },
+  "probe-2": {
+   "split": "probe",
+   "seed": 90001,
+   "params": {
+    "b": 15,
+    "p": 6
+   }
+  },
+  "probe-3": {
+   "split": "probe",
+   "seed": 90002,
+   "params": {
+    "b": 18,
+    "p": 7
+   }
+  },
+  "probe-4": {
+   "split": "probe",
+   "seed": 90003,
+   "params": {
+    "b": 22,
+    "p": 8
+   }
+  },
+  "probe-5": {
+   "split": "probe",
+   "seed": 90004,
+   "params": {
+    "b": 27,
+    "p": 9
+   }
+  },
+  "probe-6": {
+   "split": "probe",
+   "seed": 90005,
+   "params": {
+    "b": 32,
+    "p": 10
+   }
+  }
+ }
+}

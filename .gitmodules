@@ -1,0 +1,6 @@
+[submodule "pddl-generators"]
+	path = pddl-generators
+	url = https://github.com/AI-Planning/pddl-generators.git
+[submodule "sokoban/sokoban-instance-generator"]
+	path = sokoban/sokoban-instance-generator
+	url = https://github.com/levilelis/sokoban-instance-generator.git

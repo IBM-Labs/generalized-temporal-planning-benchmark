@@ -1,0 +1,68 @@
+; Chain wave 3 — generated with seed 2008
+(define (problem level-02-s07)
+  (:domain airport-ground-operations-temporal)
+  (:objects
+    plane-b777-300er-w2 plane-a380-800-w3 - heavy-plane
+    plane-b737-max8-w3 plane-e175-w3 plane-a320neo-w3 - light-plane
+    runway-code4-1 - long-runway
+    runway-code1-1 runway-code3-1 - short-runway
+    gate1 gate2 gate3 - gate
+    cleaner1 - cleaners
+    fueltruck1 fueltruck2 - fuel-truck
+  )
+  (:init
+    (cleared-for-take-off plane-b777-300er-w2)
+    (= (fuel-needed plane-b777-300er-w2) 620)
+    (needs-cleaning plane-b777-300er-w2)
+    (at_gate plane-b777-300er-w2)
+    (at_plane_gate plane-b777-300er-w2 gate2)
+    (no_passengers plane-b777-300er-w2)
+    (final-approach plane-a380-800-w3)
+    (needs-disembarking plane-a380-800-w3)
+    (cleared-for-take-off plane-a380-800-w3)
+    (= (fuel-needed plane-a380-800-w3) 807)
+    (needs-cleaning plane-a380-800-w3)
+    (final-approach plane-b737-max8-w3)
+    (needs-disembarking plane-b737-max8-w3)
+    (cleared-for-take-off plane-b737-max8-w3)
+    (= (fuel-needed plane-b737-max8-w3) 1175)
+    (clean plane-b737-max8-w3)
+    (needs-de-icing plane-b737-max8-w3)
+    (final-approach plane-e175-w3)
+    (needs-disembarking plane-e175-w3)
+    (cleared-for-take-off plane-e175-w3)
+    (= (fuel-needed plane-e175-w3) 1434)
+    (clean plane-e175-w3)
+    (needs-de-icing plane-e175-w3)
+    (final-approach plane-a320neo-w3)
+    (needs-disembarking plane-a320neo-w3)
+    (cleared-for-take-off plane-a320neo-w3)
+    (= (fuel-needed plane-a320neo-w3) 978)
+    (clean plane-a320neo-w3)
+    (available_runway runway-code4-1)
+    (available_runway runway-code1-1)
+    (available_runway runway-code3-1)
+    (available_gate gate1)
+    (available_gate gate3)
+    (available_cleaners cleaner1)
+    (available_fuel-truck fueltruck1)
+    (= (fuel-truck-level fueltruck1) 1566)
+    (available_fuel-truck fueltruck2)
+    (= (fuel-truck-level fueltruck2) 4365)
+    (= (fuel-plane-capacity) 7000)
+    (= (fuel-plane-level) 1000)
+    (= (fuel-truck-capacity) 5000)
+    (= (fueling-speed) 100)
+  )
+  (:goal
+    (and
+      (taken-off plane-b777-300er-w2)
+      (taken-off plane-a380-800-w3)
+      (taken-off plane-e175-w3)
+      (taken-off plane-a320neo-w3)
+      (at_gate plane-b737-max8-w3)
+      (no_passengers plane-b737-max8-w3)
+    )
+  )
+  (:metric minimize (total-time))
+)

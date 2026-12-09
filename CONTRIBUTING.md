@@ -2,10 +2,10 @@
 Our project welcomes external contributions. If you have an itch, please feel
 free to scratch it.
 
-To contribute code or documentation, please submit a **FIXME** [pull request](https://github.com/ibm/repo-template/pulls).
+To contribute code or documentation, please submit a [pull request](https://github.com/IBM-Labs/generalized-temporal-planning-benchmark/pulls).
 
 A good way to familiarize yourself with the codebase and contribution process is
-to look for and tackle low-hanging fruit in the **FIXME** [issue tracker](https://github.com/ibm/repo-template/issues).
+to look for and tackle low-hanging fruit in the [issue tracker](https://github.com/IBM-Labs/generalized-temporal-planning-benchmark/issues).
 Before embarking on a more ambitious contribution, please quickly [get in touch](#communication) with us.
 
 **Note: We appreciate your effort, and want to avoid a situation where a contribution
@@ -14,14 +14,14 @@ cannot be accepted at all!**
 
 ### Proposing new features
 
-If you would like to implement a new feature, please **FIXME** [raise an issue](https://github.com/ibm/repo-template/issues)
+If you would like to implement a new feature, please [raise an issue](https://github.com/IBM-Labs/generalized-temporal-planning-benchmark/issues)
 before sending a pull request so the feature can be discussed. This is to avoid
 you wasting your valuable time working on a feature that the project developers
 are not interested in accepting into the code base.
 
 ### Fixing bugs
 
-If you would like to fix a bug, please **FIXME** [raise an issue](https://github.com/ibm/repo-template/issues) before sending a
+If you would like to fix a bug, please [raise an issue](https://github.com/IBM-Labs/generalized-temporal-planning-benchmark/issues) before sending a
 pull request so it can be tracked.
 
 ### Merge approval
@@ -69,16 +69,22 @@ git commit -s
 ```
 
 ## Communication
-**FIXME** Please feel free to connect with us on our [Slack channel](link).
+Please use the [issue tracker](https://github.com/IBM-Labs/generalized-temporal-planning-benchmark/issues) for questions, problems and proposals.
 
 ## Setup
-**FIXME** Please add any special setup instructions for your project to help the developer
-become productive quickly.
+The generators need Python 3.9 or later (standard library only), `make`, a C and a C++ compiler, and Boost's
+headers for sokoban. Clone with `--recurse-submodules`, or run `git submodule update --init`, to get
+pddl-generators and the sokoban generator. See the README's "Generators" section for details.
 
 ## Testing
-**FIXME** Please provide information that helps the developer test any changes they make
-before submitting.
+`python regenerate.py --check` regenerates every test instance from its generator and compares it with the
+committed file. Every domain but sokoban must reproduce its instances byte for byte. Sokoban's search runs for a
+fixed time, so a few of its levels can differ on a slower or busier machine. For a change to one domain,
+`python regenerate.py --check DOMAIN` is enough.
 
 ## Coding style guidelines
-**FIXME** Optional, but recommended: please share any specific style guidelines you might
-have for your project.
+A domain is a folder with `domain.pddl`, `generator.py`, `test/` (with `test.json`) and `training/` (with
+`training.json`). `generator.py` provides `generate(seed, **params)`, which returns the PDDL text of one instance,
+and `LEVELS` (or `TEST`), the parameters of the test instances. The generators use only Python's standard library
+and the shared helpers in `common/gentools.py`, and a generator built from external code builds it from a copy in
+`.work/generators/`, so the checkout stays untouched.

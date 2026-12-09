@@ -1,0 +1,16 @@
+--- a/trucks.c
++++ b/trucks.c
+@@ -140,11 +140,13 @@
+         constraint = TRUE; time_version = TRUE;
+         strcpy (&domain_name[0], "Trucks-Constraints");
+       }
++        */
+         else if (strcmp (argv[i], "-time") == 0 )
+       {
+         time_version = TRUE;
+         strcpy (&domain_name[0], "Trucks-Time");
+       }
++        /*
+         else if (strcmp (argv[i], "-timetil") == 0 )
+       {
+         til_version = TRUE;

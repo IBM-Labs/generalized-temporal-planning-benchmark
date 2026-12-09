@@ -1,0 +1,423 @@
+{
+ "domain": "elevators",
+ "problems": {
+  "train-01": {
+   "split": "train",
+   "seed": 1,
+   "params": {
+    "P": 1,
+    "F": 4,
+    "A": 2,
+    "fast": 1,
+    "slow": 1,
+    "fcap": 2,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 22.001
+   }
+  },
+  "train-02": {
+   "split": "train",
+   "seed": 2,
+   "params": {
+    "P": 2,
+    "F": 4,
+    "A": 2,
+    "fast": 1,
+    "slow": 1,
+    "fcap": 2,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 42.001
+   }
+  },
+  "train-03": {
+   "split": "train",
+   "seed": 3,
+   "params": {
+    "P": 3,
+    "F": 4,
+    "A": 2,
+    "fast": 1,
+    "slow": 1,
+    "fcap": 2,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 51.003
+   }
+  },
+  "train-04": {
+   "split": "train",
+   "seed": 4,
+   "params": {
+    "P": 3,
+    "F": 4,
+    "A": 2,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 2,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 31.001
+   }
+  },
+  "train-05": {
+   "split": "train",
+   "seed": 5,
+   "params": {
+    "P": 3,
+    "F": 6,
+    "A": 3,
+    "fast": 1,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 35.002
+   }
+  },
+  "train-06": {
+   "split": "train",
+   "seed": 6,
+   "params": {
+    "P": 4,
+    "F": 6,
+    "A": 3,
+    "fast": 1,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 70.003
+   }
+  },
+  "train-07": {
+   "split": "train",
+   "seed": 7,
+   "params": {
+    "P": 4,
+    "F": 6,
+    "A": 2,
+    "fast": 1,
+    "slow": 1,
+    "fcap": 2,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 48.005
+   }
+  },
+  "train-08": {
+   "split": "train",
+   "seed": 8,
+   "params": {
+    "P": 3,
+    "F": 8,
+    "A": 4,
+    "fast": 1,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 56.002
+   }
+  },
+  "train-09": {
+   "split": "train",
+   "seed": 9,
+   "params": {
+    "P": 5,
+    "F": 6,
+    "A": 3,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 26.001
+   }
+  },
+  "train-10": {
+   "split": "train",
+   "seed": 10,
+   "params": {
+    "P": 4,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 176.003
+   }
+  },
+  "improve-01": {
+   "split": "improve",
+   "seed": 101,
+   "params": {
+    "P": 5,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 147.004
+   }
+  },
+  "improve-02": {
+   "split": "improve",
+   "seed": 102,
+   "params": {
+    "P": 6,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 106.006
+   }
+  },
+  "improve-03": {
+   "split": "improve",
+   "seed": 1103,
+   "params": {
+    "P": 7,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 76.001
+   }
+  },
+  "improve-04": {
+   "split": "improve",
+   "seed": 104,
+   "params": {
+    "P": 8,
+    "F": 8,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 156.005
+   }
+  },
+  "improve-05": {
+   "split": "improve",
+   "seed": 105,
+   "params": {
+    "P": 7,
+    "F": 10,
+    "A": 5,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 122.003
+   }
+  },
+  "improve-06": {
+   "split": "improve",
+   "seed": 106,
+   "params": {
+    "P": 8,
+    "F": 10,
+    "A": 5,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 3,
+    "scap": 2
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 173.003
+   }
+  },
+  "improve-07": {
+   "split": "improve",
+   "seed": 107,
+   "params": {
+    "P": 8,
+    "F": 12,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 4,
+    "scap": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 119.002
+   }
+  },
+  "improve-08": {
+   "split": "improve",
+   "seed": 108,
+   "params": {
+    "P": 9,
+    "F": 12,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 4,
+    "scap": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 128.003
+   }
+  },
+  "improve-09": {
+   "split": "improve",
+   "seed": 109,
+   "params": {
+    "P": 10,
+    "F": 12,
+    "A": 4,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 4,
+    "scap": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 151.004
+   }
+  },
+  "improve-10": {
+   "split": "improve",
+   "seed": 110,
+   "params": {
+    "P": 8,
+    "F": 12,
+    "A": 6,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 4,
+    "scap": 3
+   },
+   "reference": {
+    "planner": "optic",
+    "makespan": 370.008
+   }
+  },
+  "probe-1": {
+   "split": "probe",
+   "seed": 90000,
+   "params": {
+    "P": 30,
+    "F": 24,
+    "A": 8,
+    "fast": 2,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "probe-2": {
+   "split": "probe",
+   "seed": 90001,
+   "params": {
+    "P": 45,
+    "F": 24,
+    "A": 6,
+    "fast": 4,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "probe-3": {
+   "split": "probe",
+   "seed": 90002,
+   "params": {
+    "P": 60,
+    "F": 40,
+    "A": 10,
+    "fast": 4,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "probe-4": {
+   "split": "probe",
+   "seed": 90003,
+   "params": {
+    "P": 100,
+    "F": 60,
+    "A": 10,
+    "fast": 5,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "probe-5": {
+   "split": "probe",
+   "seed": 90004,
+   "params": {
+    "P": 160,
+    "F": 80,
+    "A": 10,
+    "fast": 7,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  },
+  "probe-6": {
+   "split": "probe",
+   "seed": 90005,
+   "params": {
+    "P": 240,
+    "F": 120,
+    "A": 10,
+    "fast": 10,
+    "slow": 1,
+    "fcap": 6,
+    "scap": 4
+   }
+  }
+ }
+}

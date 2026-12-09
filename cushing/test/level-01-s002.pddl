@@ -1,0 +1,33 @@
+(define (problem level-01-s002)
+	(:domain testdomain)
+	(:objects
+		var5 var2 var4 var1 var3 - variable
+	)
+	(:init
+		(norepeat var2)
+		(norepeat var1)
+		(norepeat var3)
+		(norepeat var4)
+		(norepeat var5)
+	)
+	(:goal
+		(and
+			(target1 var4)
+			(target1 var2)
+			(target3 var2)
+			(target3 var5)
+			(target1 var5)
+			(target1 var3)
+			(target3 var4)
+			(target2 var4)
+			(target2 var3)
+			(target1 var1)
+			(target2 var5)
+			(target2 var1)
+			(target3 var1)
+			(target2 var2)
+			(target3 var3)
+		)
+	)
+	(:metric minimize (total-time))
+)

@@ -1,0 +1,40 @@
+--- a/main.c
++++ b/main.c
+@@ -216,11 +216,13 @@
+         settings.constraints_pref = TRUE;
+         continue;
+       }
++        */
+         if (strcmp(argv[i], DURATIVE_OPT) == SAME)
+       {
+         settings.durative = TRUE;
+         continue;
+       }
++        /*
+         if (strcmp(argv[i], RND_CONSTANTS) == SAME)
+       {
+         settings.rnd_constants = FALSE;
+@@ -317,12 +319,12 @@
+         settings.verbose = TRUE;
+         continue;
+       }
++        */
+         if (strcmp(argv[i], NUMERIC_OPT) == SAME)
+       {
+         settings.numeric = TRUE;
+         continue;
+       }
+-        */
+         if (strcmp(argv[i], LEVELS_OPT) == SAME) {
+             settings.levels_to_use = atoi(argv[++i]);
+             continue;
+--- a/Pathways-Reactions
++++ b/Pathways-Reactions
+@@ -176,7 +176,6 @@
+ cdk46p2 + cycDp1 > cdk46p2-cycDp1
+ cdk7 [ cdk7-cycH ]> cdk7p1
+ cdk7 + cycH > cdk7-cycH
+-cdk7-cycH [ cdk7-cycH ]> cdk7p1-cycH
+ cdk7p1 + cycH > cdk7p1-cycH
+ CEBP + gP > CEBP-gP
+ _ [ CEBP-gP ]> P

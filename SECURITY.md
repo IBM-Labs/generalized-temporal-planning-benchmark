@@ -2,16 +2,10 @@
 
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
-
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+Only the latest version on the `main` branch is supported.
 
 ## Reporting a Vulnerability
 
-To report a security issue, please email $VMTalias with a description of the issue, the steps you took to create the issue, affected versions, and if known, mitigations for the issue. Our vulnerability management team will acknowledge receiving your email within 3 working days. This project follows a 90 day disclosure timeline.
+Please report a security issue privately through GitHub's
+[security advisories](https://github.com/IBM-Labs/generalized-temporal-planning-benchmark/security/advisories/new), with a description of the issue and the steps that lead to it.
+We will acknowledge the report within 3 working days. This project follows a 90 day disclosure timeline.

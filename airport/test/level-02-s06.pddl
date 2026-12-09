@@ -1,0 +1,67 @@
+; Chain wave 3 — generated with seed 2007
+(define (problem level-02-s06)
+  (:domain airport-ground-operations-temporal)
+  (:objects
+    plane-b777-300er-w3 - heavy-plane
+    plane-a320neo-w2 plane-e195-e2-w3 plane-atr72-2-w3 plane-atr72-w3 - light-plane
+    runway-code4-1 - long-runway
+    runway-code1-1 runway-code1-2 - short-runway
+    gate1 gate2 gate3 - gate
+    cleaner1 - cleaners
+    fueltruck1 fueltruck2 - fuel-truck
+  )
+  (:init
+    (cleared-for-take-off plane-a320neo-w2)
+    (= (fuel-needed plane-a320neo-w2) 937)
+    (needs-cleaning plane-a320neo-w2)
+    (needs-de-icing plane-a320neo-w2)
+    (at_gate plane-a320neo-w2)
+    (at_plane_gate plane-a320neo-w2 gate2)
+    (no_passengers plane-a320neo-w2)
+    (final-approach plane-e195-e2-w3)
+    (needs-disembarking plane-e195-e2-w3)
+    (cleared-for-take-off plane-e195-e2-w3)
+    (= (fuel-needed plane-e195-e2-w3) 1971)
+    (needs-cleaning plane-e195-e2-w3)
+    (final-approach plane-atr72-2-w3)
+    (needs-disembarking plane-atr72-2-w3)
+    (cleared-for-take-off plane-atr72-2-w3)
+    (= (fuel-needed plane-atr72-2-w3) 635)
+    (needs-cleaning plane-atr72-2-w3)
+    (final-approach plane-b777-300er-w3)
+    (needs-disembarking plane-b777-300er-w3)
+    (cleared-for-take-off plane-b777-300er-w3)
+    (= (fuel-needed plane-b777-300er-w3) 620)
+    (needs-cleaning plane-b777-300er-w3)
+    (final-approach plane-atr72-w3)
+    (needs-disembarking plane-atr72-w3)
+    (cleared-for-take-off plane-atr72-w3)
+    (= (fuel-needed plane-atr72-w3) 1463)
+    (clean plane-atr72-w3)
+    (available_runway runway-code4-1)
+    (available_runway runway-code1-1)
+    (available_runway runway-code1-2)
+    (available_gate gate1)
+    (available_gate gate3)
+    (available_cleaners cleaner1)
+    (available_fuel-truck fueltruck1)
+    (= (fuel-truck-level fueltruck1) 2703)
+    (available_fuel-truck fueltruck2)
+    (= (fuel-truck-level fueltruck2) 3904)
+    (= (fuel-plane-capacity) 7000)
+    (= (fuel-plane-level) 1000)
+    (= (fuel-truck-capacity) 5000)
+    (= (fueling-speed) 100)
+  )
+  (:goal
+    (and
+      (taken-off plane-a320neo-w2)
+      (taken-off plane-e195-e2-w3)
+      (taken-off plane-atr72-2-w3)
+      (taken-off plane-atr72-w3)
+      (at_gate plane-b777-300er-w3)
+      (no_passengers plane-b777-300er-w3)
+    )
+  )
+  (:metric minimize (total-time))
+)

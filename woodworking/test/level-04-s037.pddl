@@ -1,0 +1,138 @@
+; woodworking painting task with 11 parts
+; Machines:
+;   1 highspeed-saw
+;   1 glazer
+;   1 grinder
+;   3 immersion-varnisher
+;   1 planer
+;   1 saw
+;   2 spray-varnisher
+; random seed: 341279
+
+(define (problem level-04-s037)
+  (:domain woodworking)
+  (:objects
+    highspeed-saw0 - highspeed-saw
+    glazer0 - glazer
+    grinder0 - grinder
+    immersion-varnisher0 immersion-varnisher1 immersion-varnisher2 - immersion-varnisher
+    planer0 - planer
+    saw0 - saw
+    spray-varnisher0 spray-varnisher1 - spray-varnisher
+    black white red green blue mauve - acolour
+    cherry oak teak - awood
+    p0 p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 - part
+    b0 b1 b2 - board
+  )
+  (:init
+    (grind-treatment-change varnished colourfragments)
+    (grind-treatment-change glazed untreated)
+    (grind-treatment-change untreated untreated)
+    (grind-treatment-change colourfragments untreated)
+    (is-smooth smooth)
+    (is-smooth verysmooth)
+    (idle highspeed-saw0)
+    (empty highspeed-saw0)
+    (idle glazer0)
+    (has-colour glazer0 white)
+    (has-colour glazer0 green)
+    (has-colour glazer0 red)
+    (has-colour glazer0 mauve)
+    (has-colour glazer0 black)
+    (has-colour glazer0 blue)
+    (idle grinder0)
+    (idle immersion-varnisher0)
+    (has-colour immersion-varnisher0 white)
+    (has-colour immersion-varnisher0 red)
+    (has-colour immersion-varnisher0 green)
+    (idle immersion-varnisher1)
+    (has-colour immersion-varnisher1 mauve)
+    (has-colour immersion-varnisher1 black)
+    (has-colour immersion-varnisher1 blue)
+    (idle immersion-varnisher2)
+    (has-colour immersion-varnisher2 red)
+    (idle planer0)
+    (idle saw0)
+    (idle spray-varnisher0)
+    (has-colour spray-varnisher0 white)
+    (has-colour spray-varnisher0 mauve)
+    (idle spray-varnisher1)
+    (has-colour spray-varnisher1 red)
+    (has-colour spray-varnisher1 black)
+    (has-colour spray-varnisher1 blue)
+    (has-colour spray-varnisher1 green)
+    (unused p0)
+    (= (goal-size p0) 11)
+    (unused p1)
+    (= (goal-size p1) 14)
+    (unused p2)
+    (= (goal-size p2) 6)
+    (available p3)
+    (treatment p3 colourfragments)
+    (surface-condition p3 rough)
+    (wood p3 teak)
+    (colour p3 white)
+    (= (goal-size p3) 7)
+    (unused p4)
+    (= (goal-size p4) 8)
+    (available p5)
+    (treatment p5 varnished)
+    (surface-condition p5 rough)
+    (wood p5 oak)
+    (colour p5 green)
+    (= (goal-size p5) 7)
+    (unused p6)
+    (= (goal-size p6) 10)
+    (unused p7)
+    (= (goal-size p7) 8)
+    (unused p8)
+    (= (goal-size p8) 8)
+    (unused p9)
+    (= (goal-size p9) 8)
+    (available p10)
+    (treatment p10 glazed)
+    (surface-condition p10 smooth)
+    (wood p10 cherry)
+    (colour p10 black)
+    (= (goal-size p10) 9)
+    (= (board-size b0) 40)
+    (wood b0 teak)
+    (surface-condition b0 rough)
+    (available b0)
+    (= (board-size b1) 17)
+    (wood b1 cherry)
+    (surface-condition b1 smooth)
+    (available b1)
+    (= (board-size b2) 32)
+    (wood b2 oak)
+    (surface-condition b2 rough)
+    (available b2)
+  )
+  (:goal
+    (and
+      (available p0)
+      (colour p0 black)
+      (available p1)
+      (colour p1 red)
+      (available p2)
+      (colour p2 green)
+      (available p3)
+      (colour p3 blue)
+      (available p4)
+      (colour p4 blue)
+      (available p5)
+      (colour p5 mauve)
+      (available p6)
+      (colour p6 green)
+      (available p7)
+      (colour p7 white)
+      (available p8)
+      (colour p8 white)
+      (available p9)
+      (colour p9 green)
+      (available p10)
+      (colour p10 green)
+    )
+  )
+  (:metric minimize (total-time))
+)
