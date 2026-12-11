@@ -1,11 +1,22 @@
 # Security Policy
 
-## Supported Versions
+## Overview
 
-Only the latest version on the `main` branch is supported.
+> [!IMPORTANT]
+> **This repository is not maintained**.
 
-## Reporting a Vulnerability
+It is provided "as-is", without warranties or guarantees. Use it at your own risk. IBM does not monitor or remediate security issues in this repository.
 
-Please report a security issue privately through GitHub's
-[security advisories](https://github.com/IBM-Labs/generalized-temporal-planning-benchmark/security/advisories/new), with a description of the issue and the steps that lead to it.
-We will acknowledge the report within 3 working days. This project follows a 90 day disclosure timeline.
+## Reporting
+
+Do not submit vulnerability reports for this repository. Issues, pull requests, or security reports will neither be triaged nor addressed.
+
+## Risk Notice
+
+This repository may contain vulnerabilities and may depend on outdated third-party components.
+
+Consumers should perform their own risk assessment and testing, including dependency scanning and SBOM generation (SPDX/CycloneDX).
+
+## License & Warranty
+
+This repository license governs permissible use. There is no support, no patches, and no coordinated disclosure process for this repo.
